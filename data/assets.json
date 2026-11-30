@@ -945,11 +945,6 @@
     "etag": "\"d0c5a5b7d56731d05d6f83622ccde985\"",
     "size": 1180
   },
-  "assets/icons/gosidian.webp": {
-    "url": "https://awesomemygo.dev/icons/gosidian.webp",
-    "etag": "\"a44c90b18a1f9a710a974a6ec3cf7d87\"",
-    "size": 2302
-  },
   "assets/icons/gospeak.webp": {
     "url": "https://awesomemygo.dev/icons/gospeak.webp",
     "etag": "\"4a070380be7d0988917aecdcd32f700d\"",
@@ -1288,8 +1283,8 @@
   },
   "assets/icons/lanflow.webp": {
     "url": "https://awesomemygo.dev/icons/lanflow.webp",
-    "etag": "\"30a578ba1a6c6c4283dcd94e0f66d6ef\"",
-    "size": 4428
+    "etag": "\"14976b3c61903ec3792630f248ca7481\"",
+    "size": 5560
   },
   "assets/icons/lanscout.webp": {
     "url": "https://awesomemygo.dev/icons/lanscout.webp",
@@ -2455,11 +2450,6 @@
     "etag": "\"e2d6010f848e5cc5f322d05e864b3c8c\"",
     "size": 2974
   },
-  "assets/icons/security-sentinel.webp": {
-    "url": "https://awesomemygo.dev/icons/security-sentinel.webp",
-    "etag": "\"4832e1536b8fee5a83bd9740cb9852b7\"",
-    "size": 1532
-  },
   "assets/icons/see.webp": {
     "url": "https://awesomemygo.dev/icons/see.webp",
     "etag": "\"c95343c5bec69843dd5da4c5f96e0d4f\"",
@@ -2971,11 +2961,6 @@
     "url": "https://awesomemygo.dev/icons/wavealign.webp",
     "etag": "\"785d6aa0faf87c93973552be96b877f2\"",
     "size": 4120
-  },
-  "assets/icons/weave.webp": {
-    "url": "https://awesomemygo.dev/icons/weave.webp",
-    "etag": "\"806ae580776ead54c83c0e9e946e2d0a\"",
-    "size": 3050
   },
   "assets/icons/webdd.webp": {
     "url": "https://awesomemygo.dev/icons/webdd.webp",
@@ -4066,11 +4051,6 @@
     "url": "https://awesomemygo.dev/shots/goshell.webp",
     "etag": "\"e67e4f334a5e1387bc8f3f0b5712cbb5\"",
     "size": 34582
-  },
-  "assets/shots/gosidian.webp": {
-    "url": "https://awesomemygo.dev/shots/gosidian.webp",
-    "etag": "\"d289c6c549a7f1cff785e319a00b2188\"",
-    "size": 18960
   },
   "assets/shots/gospeak.webp": {
     "url": "https://awesomemygo.dev/shots/gospeak.webp",
@@ -5572,11 +5552,6 @@
     "etag": "\"f8277621b30ba8307c21b6ea3c0a5d35\"",
     "size": 43522
   },
-  "assets/shots/security-sentinel.webp": {
-    "url": "https://awesomemygo.dev/shots/security-sentinel.webp",
-    "etag": "\"3c199c6bef4ef6c42718a2fd21bcc139\"",
-    "size": 31396
-  },
   "assets/shots/see.webp": {
     "url": "https://awesomemygo.dev/shots/see.webp",
     "etag": "\"8db7e79b5e651e3196cede1be73c52a2\"",
@@ -6091,11 +6066,6 @@
     "url": "https://awesomemygo.dev/shots/wavealign.webp",
     "etag": "\"8b9903054fabcefdc0af32420c13158c\"",
     "size": 26150
-  },
-  "assets/shots/weave.webp": {
-    "url": "https://awesomemygo.dev/shots/weave.webp",
-    "etag": "\"ef138cf460f7e9b533ed9841f921c312\"",
-    "size": 23248
   },
   "assets/shots/webdd.webp": {
     "url": "https://awesomemygo.dev/shots/webdd.webp",
