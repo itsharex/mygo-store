@@ -19,6 +19,11 @@
     "etag": "\"d186dbc3ab92a045038773c24e9b6b57\"",
     "size": 1596
   },
+  "assets/icons/ae-mail.webp": {
+    "url": "https://awesomemygo.dev/icons/ae-mail.webp",
+    "etag": "\"b05fbb8e15339c6fae937fabcb1365cb\"",
+    "size": 2002
+  },
   "assets/icons/aemeath.webp": {
     "url": "https://awesomemygo.dev/icons/aemeath.webp",
     "etag": "\"12802fb2d2d7e5d5fb0b00d147714796\"",
@@ -33,6 +38,11 @@
     "url": "https://awesomemygo.dev/icons/agent-kanban.webp",
     "etag": "\"a15657deaa75482434b72f74b601b310\"",
     "size": 2526
+  },
+  "assets/icons/agent-remote-control-arc.webp": {
+    "url": "https://awesomemygo.dev/icons/agent-remote-control-arc.webp",
+    "etag": "\"1176c45cc378141eb1a47457a5289355\"",
+    "size": 1870
   },
   "assets/icons/agent-runner.webp": {
     "url": "https://awesomemygo.dev/icons/agent-runner.webp",
@@ -109,6 +119,11 @@
     "etag": "\"da4781a153e76711d7904216d58c09e5\"",
     "size": 2520
   },
+  "assets/icons/antigravity-monitor.webp": {
+    "url": "https://awesomemygo.dev/icons/antigravity-monitor.webp",
+    "etag": "\"4f4c6714ec41533ab3a696c81dfd4046\"",
+    "size": 2866
+  },
   "assets/icons/aozora.webp": {
     "url": "https://awesomemygo.dev/icons/aozora.webp",
     "etag": "\"9a85859d7e35358d0da5f539f12d00ab\"",
@@ -144,6 +159,11 @@
     "url": "https://awesomemygo.dev/icons/arcmd.webp",
     "etag": "\"a44b310054749a6d6b5fd46ddfea32da\"",
     "size": 5888
+  },
+  "assets/icons/ariago.webp": {
+    "url": "https://awesomemygo.dev/icons/ariago.webp",
+    "etag": "\"d9d80bc8aea3061e85d5e1d4a4630b13\"",
+    "size": 1484
   },
   "assets/icons/arion.webp": {
     "url": "https://awesomemygo.dev/icons/arion.webp",
@@ -260,6 +280,11 @@
     "etag": "\"0e6dca288efffb5f8efdbe2e008303d5\"",
     "size": 3568
   },
+  "assets/icons/boltdb-viewer.webp": {
+    "url": "https://awesomemygo.dev/icons/boltdb-viewer.webp",
+    "etag": "\"e35a710652bee668115d7579cf00d71e\"",
+    "size": 2054
+  },
   "assets/icons/bookdesk.webp": {
     "url": "https://awesomemygo.dev/icons/bookdesk.webp",
     "etag": "\"2f880ec53480ec95c12a3a2d8ebd01eb\"",
@@ -339,6 +364,11 @@
     "url": "https://awesomemygo.dev/icons/carrydock.webp",
     "etag": "\"aaacabbcaae7501a5c2869d4c523c607\"",
     "size": 4444
+  },
+  "assets/icons/carryover.webp": {
+    "url": "https://awesomemygo.dev/icons/carryover.webp",
+    "etag": "\"485a267a07bc4c0342a6b54cfa00b115\"",
+    "size": 1748
   },
   "assets/icons/catview.webp": {
     "url": "https://awesomemygo.dev/icons/catview.webp",
@@ -517,6 +547,11 @@
     "etag": "\"7c5a1434c487c6191efc54c22bb2f59f\"",
     "size": 2624
   },
+  "assets/icons/cundi.webp": {
+    "url": "https://awesomemygo.dev/icons/cundi.webp",
+    "etag": "\"0de7fb4d30cf01ef02d4d285965fea87\"",
+    "size": 1816
+  },
   "assets/icons/curb.webp": {
     "url": "https://awesomemygo.dev/icons/curb.webp",
     "etag": "\"9ceae53e3adb8390b622173661b3a06d\"",
@@ -557,6 +592,11 @@
     "etag": "\"94a51a681becb0fea9f7407fba8c471c\"",
     "size": 1570
   },
+  "assets/icons/debris.webp": {
+    "url": "https://awesomemygo.dev/icons/debris.webp",
+    "etag": "\"7c966025fc09f7e004719b92d205df9c\"",
+    "size": 1446
+  },
   "assets/icons/deckle.webp": {
     "url": "https://awesomemygo.dev/icons/deckle.webp",
     "etag": "\"a8c319915f6da21c6284dab98e065534\"",
@@ -592,6 +632,11 @@
     "etag": "\"624e12c001c2f05c85a6924664055ff2\"",
     "size": 3120
   },
+  "assets/icons/didadesk.webp": {
+    "url": "https://awesomemygo.dev/icons/didadesk.webp",
+    "etag": "\"de1ff083c7f597b6209a51b9d983a3f6\"",
+    "size": 3714
+  },
   "assets/icons/dimina-desktop.webp": {
     "url": "https://awesomemygo.dev/icons/dimina-desktop.webp",
     "etag": "\"401e550c20b45010ab035cabc60ac7d3\"",
@@ -621,11 +666,6 @@
     "url": "https://awesomemygo.dev/icons/downloader.webp",
     "etag": "\"1576ba389653648237db16037d56c912\"",
     "size": 1296
-  },
-  "assets/icons/driga.webp": {
-    "url": "https://awesomemygo.dev/icons/driga.webp",
-    "etag": "\"fa9c79ab230e7d4334aa916aedb76793\"",
-    "size": 2160
   },
   "assets/icons/droi.webp": {
     "url": "https://awesomemygo.dev/icons/droi.webp",
@@ -767,6 +807,11 @@
     "etag": "\"5eb01bcfcb92f20822f9df6d7e264ae1\"",
     "size": 2522
   },
+  "assets/icons/flowlens.webp": {
+    "url": "https://awesomemygo.dev/icons/flowlens.webp",
+    "etag": "\"160edf207847521484d363c0379a0eeb\"",
+    "size": 2056
+  },
   "assets/icons/flowlog.webp": {
     "url": "https://awesomemygo.dev/icons/flowlog.webp",
     "etag": "\"2a7909203c78f162b338e0a1f80bc374\"",
@@ -816,6 +861,11 @@
     "url": "https://awesomemygo.dev/icons/fx-desktop.webp",
     "etag": "\"72d8bb5b0ad8e59ad04db86a0c1f6da2\"",
     "size": 1040
+  },
+  "assets/icons/galscaler.webp": {
+    "url": "https://awesomemygo.dev/icons/galscaler.webp",
+    "etag": "\"e061dd6c976342769a98c4dd803517fc\"",
+    "size": 2444
   },
   "assets/icons/game-presence.webp": {
     "url": "https://awesomemygo.dev/icons/game-presence.webp",
@@ -947,8 +997,8 @@
   },
   "assets/icons/gospeak.webp": {
     "url": "https://awesomemygo.dev/icons/gospeak.webp",
-    "etag": "\"4a070380be7d0988917aecdcd32f700d\"",
-    "size": 4222
+    "etag": "\"b1ef4dbec15536168d58ccf00b4f81a6\"",
+    "size": 7244
   },
   "assets/icons/gossh.webp": {
     "url": "https://awesomemygo.dev/icons/gossh.webp",
@@ -964,6 +1014,11 @@
     "url": "https://awesomemygo.dev/icons/gotrust.webp",
     "etag": "\"47e723038b495e09f4e46f552230ebd5\"",
     "size": 1926
+  },
+  "assets/icons/gpupulse.webp": {
+    "url": "https://awesomemygo.dev/icons/gpupulse.webp",
+    "etag": "\"1670c680e69857ede20e2f24ba41b596\"",
+    "size": 4498
   },
   "assets/icons/grabby.webp": {
     "url": "https://awesomemygo.dev/icons/grabby.webp",
@@ -1080,6 +1135,11 @@
     "etag": "\"c9ae5ca44de21f919a47dd288d6862af\"",
     "size": 5866
   },
+  "assets/icons/huncrow.webp": {
+    "url": "https://awesomemygo.dev/icons/huncrow.webp",
+    "etag": "\"a85bc4269e27702cdfd7e3e25058544c\"",
+    "size": 2126
+  },
   "assets/icons/hyla.webp": {
     "url": "https://awesomemygo.dev/icons/hyla.webp",
     "etag": "\"4de67d0485486ab1ab8005f04cb8cd5c\"",
@@ -1104,6 +1164,11 @@
     "url": "https://awesomemygo.dev/icons/imyemail-cloud-mygo.webp",
     "etag": "\"f8d220450a51ebbe5c1abbf722d66de7\"",
     "size": 1284
+  },
+  "assets/icons/incipit.webp": {
+    "url": "https://awesomemygo.dev/icons/incipit.webp",
+    "etag": "\"7c099ee6a9ab0dd69951cc50d9b0459a\"",
+    "size": 5490
   },
   "assets/icons/inferyard-studio.webp": {
     "url": "https://awesomemygo.dev/icons/inferyard-studio.webp",
@@ -1149,6 +1214,11 @@
     "url": "https://awesomemygo.dev/icons/jstv-player.webp",
     "etag": "\"2cffa8cd4433f73747ad5f7f3b594aea\"",
     "size": 850
+  },
+  "assets/icons/jumpvnc.webp": {
+    "url": "https://awesomemygo.dev/icons/jumpvnc.webp",
+    "etag": "\"0002f14dd0797f38ba158d7005a136a7\"",
+    "size": 3112
   },
   "assets/icons/jun.webp": {
     "url": "https://awesomemygo.dev/icons/jun.webp",
@@ -1331,6 +1401,11 @@
     "etag": "\"acbf7bc7a10556c5ce84085e658643cd\"",
     "size": 3192
   },
+  "assets/icons/linekey.webp": {
+    "url": "https://awesomemygo.dev/icons/linekey.webp",
+    "etag": "\"347a05490e08003ea1067320fd979506\"",
+    "size": 1000
+  },
   "assets/icons/linkdeck.webp": {
     "url": "https://awesomemygo.dev/icons/linkdeck.webp",
     "etag": "\"79c4f5785594d92c40aa113eb5dab1fc\"",
@@ -1340,6 +1415,11 @@
     "url": "https://awesomemygo.dev/icons/lintel.webp",
     "etag": "\"d9514e9c4e4a5cdc449e4980ac844da2\"",
     "size": 970
+  },
+  "assets/icons/listenbox.webp": {
+    "url": "https://awesomemygo.dev/icons/listenbox.webp",
+    "etag": "\"827d93da741143c570c157ed0dda4720\"",
+    "size": 926
   },
   "assets/icons/litemd.webp": {
     "url": "https://awesomemygo.dev/icons/litemd.webp",
@@ -1510,6 +1590,11 @@
     "etag": "\"38cbbc752d8c22614b631f993a3994ec\"",
     "size": 920
   },
+  "assets/icons/md.webp": {
+    "url": "https://awesomemygo.dev/icons/md.webp",
+    "etag": "\"e31d0b88ff64cacc95be3735ca99a178\"",
+    "size": 1272
+  },
   "assets/icons/mediago.webp": {
     "url": "https://awesomemygo.dev/icons/mediago.webp",
     "etag": "\"5d5f6e13ca462f8c25caee14d417e5dc\"",
@@ -1565,6 +1650,11 @@
     "url": "https://awesomemygo.dev/icons/miguwave.webp",
     "etag": "\"972719b16d9e2a29e3c628683b231da9\"",
     "size": 2478
+  },
+  "assets/icons/mikutv.webp": {
+    "url": "https://awesomemygo.dev/icons/mikutv.webp",
+    "etag": "\"761e37a6f9d20e77db5b7e6eb3bddc19\"",
+    "size": 756
   },
   "assets/icons/mingle.webp": {
     "url": "https://awesomemygo.dev/icons/mingle.webp",
@@ -1681,6 +1771,11 @@
     "url": "https://awesomemygo.dev/icons/mujicagent.webp",
     "etag": "\"832c091dd491bbf33556b0c227497b65\"",
     "size": 1614
+  },
+  "assets/icons/mumu-tv.webp": {
+    "url": "https://awesomemygo.dev/icons/mumu-tv.webp",
+    "etag": "\"abfa56a771dabab038fbe2d3b7b02002\"",
+    "size": 4232
   },
   "assets/icons/muo.webp": {
     "url": "https://awesomemygo.dev/icons/muo.webp",
@@ -1802,6 +1897,11 @@
     "etag": "\"f485d517fe41a3536ea1bb9accdd153a\"",
     "size": 502
   },
+  "assets/icons/myguo.webp": {
+    "url": "https://awesomemygo.dev/icons/myguo.webp",
+    "etag": "\"5a5d25760846bcbce725271787502e25\"",
+    "size": 3386
+  },
   "assets/icons/mylock.webp": {
     "url": "https://awesomemygo.dev/icons/mylock.webp",
     "etag": "\"98e76f6371476184c624966c432e0270\"",
@@ -1811,6 +1911,16 @@
     "url": "https://awesomemygo.dev/icons/mymcp.webp",
     "etag": "\"1cb0ba7659147616da9fb43ec4a1a8af\"",
     "size": 1732
+  },
+  "assets/icons/mymusic.webp": {
+    "url": "https://awesomemygo.dev/icons/mymusic.webp",
+    "etag": "\"7b530b7e005f1b554265c14f02379474\"",
+    "size": 1164
+  },
+  "assets/icons/myocr.webp": {
+    "url": "https://awesomemygo.dev/icons/myocr.webp",
+    "etag": "\"52a5f4c636180841967d701f10cf4251\"",
+    "size": 1984
   },
   "assets/icons/mypack.webp": {
     "url": "https://awesomemygo.dev/icons/mypack.webp",
@@ -1908,6 +2018,11 @@
     "etag": "\"cbdbb6fec7bbe2f413d67b7a9ac14b4b\"",
     "size": 2280
   },
+  "assets/icons/nevermind.webp": {
+    "url": "https://awesomemygo.dev/icons/nevermind.webp",
+    "etag": "\"103c67cbced19ed335ce1ece7cd51bd7\"",
+    "size": 2558
+  },
   "assets/icons/new-century-renamer.webp": {
     "url": "https://awesomemygo.dev/icons/new-century-renamer.webp",
     "etag": "\"026504433643fc3faaa106cf83a851c0\"",
@@ -1947,6 +2062,11 @@
     "url": "https://awesomemygo.dev/icons/notes.webp",
     "etag": "\"bc7c3cc7fa5720dc775ab9d559704379\"",
     "size": 1938
+  },
+  "assets/icons/notirex.webp": {
+    "url": "https://awesomemygo.dev/icons/notirex.webp",
+    "etag": "\"1a90b71d001e12c9a487d517e0affc12\"",
+    "size": 2504
   },
   "assets/icons/nova.webp": {
     "url": "https://awesomemygo.dev/icons/nova.webp",
@@ -2023,6 +2143,11 @@
     "etag": "\"5d68b176cbe224d6ed9f355ac4bd39bf\"",
     "size": 3972
   },
+  "assets/icons/openprintcast.webp": {
+    "url": "https://awesomemygo.dev/icons/openprintcast.webp",
+    "etag": "\"f4b0aac46b9b3860873d2fa6a03c7863\"",
+    "size": 2260
+  },
   "assets/icons/opensynapse.webp": {
     "url": "https://awesomemygo.dev/icons/opensynapse.webp",
     "etag": "\"4edb5b7f94857a5949decfba3ba867e4\"",
@@ -2057,6 +2182,11 @@
     "url": "https://awesomemygo.dev/icons/orole-os.webp",
     "etag": "\"fe30b8d8829d493ed0a0ebeff5f6ce3a\"",
     "size": 594
+  },
+  "assets/icons/orqestra-oss.webp": {
+    "url": "https://awesomemygo.dev/icons/orqestra-oss.webp",
+    "etag": "\"922bcd8653a4447cd121caa22994948b\"",
+    "size": 2410
   },
   "assets/icons/oshell-desktop.webp": {
     "url": "https://awesomemygo.dev/icons/oshell-desktop.webp",
@@ -2113,6 +2243,11 @@
     "etag": "\"c0b11d474bacff669ecb614cf3a086b3\"",
     "size": 2340
   },
+  "assets/icons/picflow.webp": {
+    "url": "https://awesomemygo.dev/icons/picflow.webp",
+    "etag": "\"2a35c5806ae69cd754ddbd2470f82c50\"",
+    "size": 1584
+  },
   "assets/icons/pickphoto.webp": {
     "url": "https://awesomemygo.dev/icons/pickphoto.webp",
     "etag": "\"6bb66c5c8a392e8e189b9ddb2a47f070\"",
@@ -2133,6 +2268,11 @@
     "etag": "\"1cd813146bfcca07e08a08ea8b02bfa6\"",
     "size": 848
   },
+  "assets/icons/pinstill.webp": {
+    "url": "https://awesomemygo.dev/icons/pinstill.webp",
+    "etag": "\"bda8d893e85ab3a9aa60e68c82a9c388\"",
+    "size": 1902
+  },
   "assets/icons/pith-desk.webp": {
     "url": "https://awesomemygo.dev/icons/pith-desk.webp",
     "etag": "\"eb8503f3184fb6a88447bde6cfdf7273\"",
@@ -2148,10 +2288,15 @@
     "etag": "\"dcb83bdfac08357b73a510fcf9b45dfe\"",
     "size": 1902
   },
+  "assets/icons/planck.webp": {
+    "url": "https://awesomemygo.dev/icons/planck.webp",
+    "etag": "\"1f6b0caa6ce14e4562345fb171ebcc82\"",
+    "size": 2432
+  },
   "assets/icons/planet-windows.webp": {
     "url": "https://awesomemygo.dev/icons/planet-windows.webp",
-    "etag": "\"cd66e03bf62f94ada3ba0d3d3f2c59ce\"",
-    "size": 910
+    "etag": "\"baee7e6dbcb035b79bad9f4bc03b890b\"",
+    "size": 1928
   },
   "assets/icons/png-to-ico.webp": {
     "url": "https://awesomemygo.dev/icons/png-to-ico.webp",
@@ -2675,6 +2820,11 @@
     "etag": "\"7a05a81443656ccaa3f41d26549baa6b\"",
     "size": 2710
   },
+  "assets/icons/temino.webp": {
+    "url": "https://awesomemygo.dev/icons/temino.webp",
+    "etag": "\"d7558440a406a309ba6cd92b79b934da\"",
+    "size": 3116
+  },
   "assets/icons/tendedero-in-mygo.webp": {
     "url": "https://awesomemygo.dev/icons/tendedero-in-mygo.webp",
     "etag": "\"3fa555d1957d6115f00c3dddbe3eb226\"",
@@ -2754,6 +2904,11 @@
     "url": "https://awesomemygo.dev/icons/tomoru.webp",
     "etag": "\"94e79d1ce4d0679187418f063d3a1d98\"",
     "size": 3636
+  },
+  "assets/icons/tossy.webp": {
+    "url": "https://awesomemygo.dev/icons/tossy.webp",
+    "etag": "\"5edad93eda28c48d68f34fcccbc3db75\"",
+    "size": 2490
   },
   "assets/icons/touko.webp": {
     "url": "https://awesomemygo.dev/icons/touko.webp",
@@ -3002,6 +3157,16 @@
     "etag": "\"1ff1e3ea813986caa8e4a75f0f9a7498\"",
     "size": 2812
   },
+  "assets/icons/xdl.webp": {
+    "url": "https://awesomemygo.dev/icons/xdl.webp",
+    "etag": "\"9fb3b9f3d1abb07afa37e42fdce75c52\"",
+    "size": 1676
+  },
+  "assets/icons/xi.webp": {
+    "url": "https://awesomemygo.dev/icons/xi.webp",
+    "etag": "\"084319dcbcce4b728731452659ef44e5\"",
+    "size": 3186
+  },
   "assets/icons/xiangqi-go.webp": {
     "url": "https://awesomemygo.dev/icons/xiangqi-go.webp",
     "etag": "\"b8c0f552fb89f89767492de96a545f03\"",
@@ -3051,6 +3216,11 @@
     "url": "https://awesomemygo.dev/icons/yt-music-player.webp",
     "etag": "\"58953e08e0aaf4de3756dbcbb2010ac2\"",
     "size": 3276
+  },
+  "assets/icons/ytb-music.webp": {
+    "url": "https://awesomemygo.dev/icons/ytb-music.webp",
+    "etag": "\"03b668423fb3cfba5e38005634a5d96e\"",
+    "size": 3110
   },
   "assets/icons/ytbplus.webp": {
     "url": "https://awesomemygo.dev/icons/ytbplus.webp",
@@ -3122,6 +3292,11 @@
     "etag": "\"a0ce794ca07b4a191c55e87bd2fd1167\"",
     "size": 18932
   },
+  "assets/shots/ae-mail.webp": {
+    "url": "https://awesomemygo.dev/shots/ae-mail.webp",
+    "etag": "\"ab06af066d0b1d9c6e8a786c0f222acc\"",
+    "size": 31352
+  },
   "assets/shots/aemeath.webp": {
     "url": "https://awesomemygo.dev/shots/aemeath.webp",
     "etag": "\"ea5bb61086266ea9518283762d7648c5\"",
@@ -3136,6 +3311,11 @@
     "url": "https://awesomemygo.dev/shots/agent-kanban.webp",
     "etag": "\"e1a9d0a0b58408b286118ddb05df32d5\"",
     "size": 20598
+  },
+  "assets/shots/agent-remote-control-arc.webp": {
+    "url": "https://awesomemygo.dev/shots/agent-remote-control-arc.webp",
+    "etag": "\"2c4dd5c8ad902537c601ca4ba6ea728f\"",
+    "size": 32408
   },
   "assets/shots/agent-runner.webp": {
     "url": "https://awesomemygo.dev/shots/agent-runner.webp",
@@ -3212,6 +3392,11 @@
     "etag": "\"59b6f144c6cf6f33da9fcdcf9f054a4f\"",
     "size": 25796
   },
+  "assets/shots/antigravity-monitor.webp": {
+    "url": "https://awesomemygo.dev/shots/antigravity-monitor.webp",
+    "etag": "\"8989e2118e8737de6c0e0646ab059429\"",
+    "size": 46992
+  },
   "assets/shots/aozora.webp": {
     "url": "https://awesomemygo.dev/shots/aozora.webp",
     "etag": "\"cb9dc125ca3879e5b6bbc7ddd09b2e0f\"",
@@ -3247,6 +3432,11 @@
     "etag": "\"cdcf87f5a7087b97a1eca374fc4b0a6e\"",
     "size": 84434
   },
+  "assets/shots/ariago.webp": {
+    "url": "https://awesomemygo.dev/shots/ariago.webp",
+    "etag": "\"898ce08783dd44910fd12493d9691be5\"",
+    "size": 45820
+  },
   "assets/shots/arion.webp": {
     "url": "https://awesomemygo.dev/shots/arion.webp",
     "etag": "\"7d01d711321f5c3cd0d95a233b966f52\"",
@@ -3264,8 +3454,8 @@
   },
   "assets/shots/atlas.webp": {
     "url": "https://awesomemygo.dev/shots/atlas.webp",
-    "etag": "\"f1722b85767433f67c9424b327ce0cff\"",
-    "size": 6800
+    "etag": "\"9e5f37a7bd11b4ed6dfb2263326fa8d5\"",
+    "size": 132222
   },
   "assets/shots/atrust-hub.webp": {
     "url": "https://awesomemygo.dev/shots/atrust-hub.webp",
@@ -3362,6 +3552,11 @@
     "etag": "\"628602d8254a867bec7a3a20254d2d55\"",
     "size": 35816
   },
+  "assets/shots/boltdb-viewer.webp": {
+    "url": "https://awesomemygo.dev/shots/boltdb-viewer.webp",
+    "etag": "\"8d485259109ea58c68b292964dd22673\"",
+    "size": 24132
+  },
   "assets/shots/bookdesk.webp": {
     "url": "https://awesomemygo.dev/shots/bookdesk.webp",
     "etag": "\"9239aef54e223fe9b38afa7ba089c9e8\"",
@@ -3441,6 +3636,11 @@
     "url": "https://awesomemygo.dev/shots/carrydock.webp",
     "etag": "\"fb8b69a50642dd6a139b0c420829ddfe\"",
     "size": 48520
+  },
+  "assets/shots/carryover.webp": {
+    "url": "https://awesomemygo.dev/shots/carryover.webp",
+    "etag": "\"c870344ed1848613ad444f47727d5648\"",
+    "size": 54672
   },
   "assets/shots/catview.webp": {
     "url": "https://awesomemygo.dev/shots/catview.webp",
@@ -3627,6 +3827,11 @@
     "etag": "\"1e9d434c7d2b96fe728bc386f1b11459\"",
     "size": 22036
   },
+  "assets/shots/cundi.webp": {
+    "url": "https://awesomemygo.dev/shots/cundi.webp",
+    "etag": "\"55a6438823bef76a3f47487571090e25\"",
+    "size": 82648
+  },
   "assets/shots/curb.webp": {
     "url": "https://awesomemygo.dev/shots/curb.webp",
     "etag": "\"4baa397fc1c1c629dfe6b82a8a1bfaa9\"",
@@ -3667,6 +3872,11 @@
     "etag": "\"1a6fc28ca0ee2fad5247c1d842fefdbc\"",
     "size": 24642
   },
+  "assets/shots/debris.webp": {
+    "url": "https://awesomemygo.dev/shots/debris.webp",
+    "etag": "\"e8d14790ee516981f6c301a187b0cba2\"",
+    "size": 48460
+  },
   "assets/shots/deckle.webp": {
     "url": "https://awesomemygo.dev/shots/deckle.webp",
     "etag": "\"66d3f4686b2528e88ad11a275378cc20\"",
@@ -3702,6 +3912,11 @@
     "etag": "\"5ba3ba178e602a0d8993d055b24ee793\"",
     "size": 38134
   },
+  "assets/shots/didadesk.webp": {
+    "url": "https://awesomemygo.dev/shots/didadesk.webp",
+    "etag": "\"0e38732f9e8c1dc101bc5b0174a87b7d\"",
+    "size": 36878
+  },
   "assets/shots/dimina-desktop.webp": {
     "url": "https://awesomemygo.dev/shots/dimina-desktop.webp",
     "etag": "\"3964e22e3785ad1ca7dee29c31c269d5\"",
@@ -3731,11 +3946,6 @@
     "url": "https://awesomemygo.dev/shots/downloader.webp",
     "etag": "\"ee5175be19599f8a908781f233f9177e\"",
     "size": 29234
-  },
-  "assets/shots/driga.webp": {
-    "url": "https://awesomemygo.dev/shots/driga.webp",
-    "etag": "\"b39761d0cb7bf0cc80c4dde389e5bbb3\"",
-    "size": 47544
   },
   "assets/shots/droi.webp": {
     "url": "https://awesomemygo.dev/shots/droi.webp",
@@ -3877,6 +4087,11 @@
     "etag": "\"27b0c5211eac92313e81b4bbee98f342\"",
     "size": 14590
   },
+  "assets/shots/flowlens.webp": {
+    "url": "https://awesomemygo.dev/shots/flowlens.webp",
+    "etag": "\"74937a9a871e5d84070a4fd80a153232\"",
+    "size": 77776
+  },
   "assets/shots/flowlog.webp": {
     "url": "https://awesomemygo.dev/shots/flowlog.webp",
     "etag": "\"8c13cda29ea7157ee0e686d6e02ea03d\"",
@@ -3926,6 +4141,11 @@
     "url": "https://awesomemygo.dev/shots/fx-desktop.webp",
     "etag": "\"5d6f65329a3a69a6e259504e2c131745\"",
     "size": 42826
+  },
+  "assets/shots/galscaler.webp": {
+    "url": "https://awesomemygo.dev/shots/galscaler.webp",
+    "etag": "\"86fe759832a86689377b76d2deecef75\"",
+    "size": 17174
   },
   "assets/shots/game-presence.webp": {
     "url": "https://awesomemygo.dev/shots/game-presence.webp",
@@ -4054,8 +4274,8 @@
   },
   "assets/shots/gospeak.webp": {
     "url": "https://awesomemygo.dev/shots/gospeak.webp",
-    "etag": "\"5c9d341261a8a7bbe15490c33297f19f\"",
-    "size": 17436
+    "etag": "\"8f4b549fcc960de21628231382b0e7b2\"",
+    "size": 12510
   },
   "assets/shots/gossh.webp": {
     "url": "https://awesomemygo.dev/shots/gossh.webp",
@@ -4071,6 +4291,11 @@
     "url": "https://awesomemygo.dev/shots/gotrust.webp",
     "etag": "\"ed80363743783ab89ed0df779279bf1b\"",
     "size": 26240
+  },
+  "assets/shots/gpupulse.webp": {
+    "url": "https://awesomemygo.dev/shots/gpupulse.webp",
+    "etag": "\"337e419c57eca5d582cbc3671c40b67d\"",
+    "size": 46414
   },
   "assets/shots/grabby.webp": {
     "url": "https://awesomemygo.dev/shots/grabby.webp",
@@ -4187,6 +4412,11 @@
     "etag": "\"30f837d1be46cb02c30e790d81a1a4fb\"",
     "size": 13634
   },
+  "assets/shots/huncrow.webp": {
+    "url": "https://awesomemygo.dev/shots/huncrow.webp",
+    "etag": "\"aecdaf35957b9ae95485601ef8486cb8\"",
+    "size": 66280
+  },
   "assets/shots/hyla.webp": {
     "url": "https://awesomemygo.dev/shots/hyla.webp",
     "etag": "\"1c25bc43241540aa7d94bd708ea55ad3\"",
@@ -4211,6 +4441,11 @@
     "url": "https://awesomemygo.dev/shots/imyemail-cloud-mygo.webp",
     "etag": "\"3f34d964256e887e1ade73f129a91474\"",
     "size": 21078
+  },
+  "assets/shots/incipit.webp": {
+    "url": "https://awesomemygo.dev/shots/incipit.webp",
+    "etag": "\"3a19c92e71196fccc4981efd4f17fd33\"",
+    "size": 71722
   },
   "assets/shots/inferyard-studio.webp": {
     "url": "https://awesomemygo.dev/shots/inferyard-studio.webp",
@@ -4256,6 +4491,11 @@
     "url": "https://awesomemygo.dev/shots/jstv-player.webp",
     "etag": "\"37ca865b901c2bdba91d05bed24aaed8\"",
     "size": 14482
+  },
+  "assets/shots/jumpvnc.webp": {
+    "url": "https://awesomemygo.dev/shots/jumpvnc.webp",
+    "etag": "\"e106045ae322e9c8840793742a98cc2c\"",
+    "size": 16184
   },
   "assets/shots/jun.webp": {
     "url": "https://awesomemygo.dev/shots/jun.webp",
@@ -4437,6 +4677,11 @@
     "etag": "\"f82e75250fa15c96e602f2c453ee4362\"",
     "size": 44394
   },
+  "assets/shots/linekey.webp": {
+    "url": "https://awesomemygo.dev/shots/linekey.webp",
+    "etag": "\"1e2701f08f4b6e76c92e5937aa9fd5e2\"",
+    "size": 50622
+  },
   "assets/shots/linkdeck.webp": {
     "url": "https://awesomemygo.dev/shots/linkdeck.webp",
     "etag": "\"f7dfdf391387cc51a5c39e5bdc8e1e58\"",
@@ -4446,6 +4691,11 @@
     "url": "https://awesomemygo.dev/shots/lintel.webp",
     "etag": "\"1c125b47db737ec9106d93d0aa192f9b\"",
     "size": 4500
+  },
+  "assets/shots/listenbox.webp": {
+    "url": "https://awesomemygo.dev/shots/listenbox.webp",
+    "etag": "\"003060a2a03e0d7dace73afca96ae166\"",
+    "size": 97976
   },
   "assets/shots/litemd.webp": {
     "url": "https://awesomemygo.dev/shots/litemd.webp",
@@ -4612,6 +4862,11 @@
     "etag": "\"debb3a817e27c086eae1690ead353c8c\"",
     "size": 3540
   },
+  "assets/shots/md.webp": {
+    "url": "https://awesomemygo.dev/shots/md.webp",
+    "etag": "\"c4bca616195ce4bb5126a02665809d72\"",
+    "size": 53630
+  },
   "assets/shots/mediago.webp": {
     "url": "https://awesomemygo.dev/shots/mediago.webp",
     "etag": "\"ec9cd6d0b18c0af920963c21b009a536\"",
@@ -4666,6 +4921,11 @@
     "url": "https://awesomemygo.dev/shots/miguwave.webp",
     "etag": "\"0756ef691b17c101003717b11f9905f6\"",
     "size": 58168
+  },
+  "assets/shots/mikutv.webp": {
+    "url": "https://awesomemygo.dev/shots/mikutv.webp",
+    "etag": "\"ec4115aca0e7f755788f9c1a8f76c384\"",
+    "size": 14338
   },
   "assets/shots/mingle.webp": {
     "url": "https://awesomemygo.dev/shots/mingle.webp",
@@ -4781,6 +5041,11 @@
     "url": "https://awesomemygo.dev/shots/mujicagent.webp",
     "etag": "\"1d7b3bc9bb42a1a8fa2ff6953dc59537\"",
     "size": 26874
+  },
+  "assets/shots/mumu-tv.webp": {
+    "url": "https://awesomemygo.dev/shots/mumu-tv.webp",
+    "etag": "\"05d1563675a455facd4ca0499d7764df\"",
+    "size": 41620
   },
   "assets/shots/muo.webp": {
     "url": "https://awesomemygo.dev/shots/muo.webp",
@@ -4902,6 +5167,11 @@
     "etag": "\"0c60bc6e03d2e0203797953f9611d42a\"",
     "size": 26644
   },
+  "assets/shots/myguo.webp": {
+    "url": "https://awesomemygo.dev/shots/myguo.webp",
+    "etag": "\"56c0ce4b303b347e833a08e8b4e4478d\"",
+    "size": 50682
+  },
   "assets/shots/mylock.webp": {
     "url": "https://awesomemygo.dev/shots/mylock.webp",
     "etag": "\"f62c4d0551d513ed17467cdf2fdd3e5d\"",
@@ -4911,6 +5181,16 @@
     "url": "https://awesomemygo.dev/shots/mymcp.webp",
     "etag": "\"ac95917581487ea761843c9d1225183b\"",
     "size": 13772
+  },
+  "assets/shots/mymusic.webp": {
+    "url": "https://awesomemygo.dev/shots/mymusic.webp",
+    "etag": "\"794c4b161c4be908ad0c8a820d77bf56\"",
+    "size": 13408
+  },
+  "assets/shots/myocr.webp": {
+    "url": "https://awesomemygo.dev/shots/myocr.webp",
+    "etag": "\"51ad05cc028a265f0637631dc3ba475d\"",
+    "size": 47042
   },
   "assets/shots/mypack.webp": {
     "url": "https://awesomemygo.dev/shots/mypack.webp",
@@ -5012,6 +5292,11 @@
     "etag": "\"627997fc423a9edd52158d29e8b70dc9\"",
     "size": 92076
   },
+  "assets/shots/nevermind.webp": {
+    "url": "https://awesomemygo.dev/shots/nevermind.webp",
+    "etag": "\"c45ebeb79a163027ab84399c897443a0\"",
+    "size": 21464
+  },
   "assets/shots/new-century-renamer.webp": {
     "url": "https://awesomemygo.dev/shots/new-century-renamer.webp",
     "etag": "\"78408a22e7c2405513b262b78d69fbc0\"",
@@ -5051,6 +5336,11 @@
     "url": "https://awesomemygo.dev/shots/notes.webp",
     "etag": "\"fd77e13a5e2cb13572ea77a92cc1512b\"",
     "size": 27094
+  },
+  "assets/shots/notirex.webp": {
+    "url": "https://awesomemygo.dev/shots/notirex.webp",
+    "etag": "\"1fd18c091f9e339e4e43143ea1d44345\"",
+    "size": 41854
   },
   "assets/shots/nova.webp": {
     "url": "https://awesomemygo.dev/shots/nova.webp",
@@ -5127,6 +5417,11 @@
     "etag": "\"fa33f36bc1a4ff06ffec59e1de01dfdd\"",
     "size": 19060
   },
+  "assets/shots/openprintcast.webp": {
+    "url": "https://awesomemygo.dev/shots/openprintcast.webp",
+    "etag": "\"1252cf49a8b466accf6b26465792ec34\"",
+    "size": 21082
+  },
   "assets/shots/opensynapse.webp": {
     "url": "https://awesomemygo.dev/shots/opensynapse.webp",
     "etag": "\"0cc6149170efe4c537daeb686aa02366\"",
@@ -5161,6 +5456,11 @@
     "url": "https://awesomemygo.dev/shots/orole-os.webp",
     "etag": "\"de89d75561622b7b20fd837706e2949d\"",
     "size": 45000
+  },
+  "assets/shots/orqestra-oss.webp": {
+    "url": "https://awesomemygo.dev/shots/orqestra-oss.webp",
+    "etag": "\"778dc1a925b87599a292156878ccd563\"",
+    "size": 39260
   },
   "assets/shots/oshell-desktop.webp": {
     "url": "https://awesomemygo.dev/shots/oshell-desktop.webp",
@@ -5217,6 +5517,11 @@
     "etag": "\"ec2dffaf4254ccdb434c78db401d7d0c\"",
     "size": 3972
   },
+  "assets/shots/picflow.webp": {
+    "url": "https://awesomemygo.dev/shots/picflow.webp",
+    "etag": "\"31d52dcc75d0400d90b60c0dc382ee72\"",
+    "size": 37174
+  },
   "assets/shots/pickphoto.webp": {
     "url": "https://awesomemygo.dev/shots/pickphoto.webp",
     "etag": "\"56bc6a30801a5e2a43781fe912ceadfa\"",
@@ -5237,6 +5542,11 @@
     "etag": "\"32498a330db2d8f81bee31f7a3b5f906\"",
     "size": 6472
   },
+  "assets/shots/pinstill.webp": {
+    "url": "https://awesomemygo.dev/shots/pinstill.webp",
+    "etag": "\"135901c2649f6b15e9fa85137f90f027\"",
+    "size": 22484
+  },
   "assets/shots/pith-desk.webp": {
     "url": "https://awesomemygo.dev/shots/pith-desk.webp",
     "etag": "\"01e406669caea4f14ec0d6289bae6d8f\"",
@@ -5252,10 +5562,15 @@
     "etag": "\"690f18de276318f2fe6eb3745c8db8dd\"",
     "size": 26806
   },
+  "assets/shots/planck.webp": {
+    "url": "https://awesomemygo.dev/shots/planck.webp",
+    "etag": "\"c39b2ec738d5eb495169b1c11095b17d\"",
+    "size": 28080
+  },
   "assets/shots/planet-windows.webp": {
     "url": "https://awesomemygo.dev/shots/planet-windows.webp",
-    "etag": "\"8d400ca7449260aaf00e708d543e81be\"",
-    "size": 47410
+    "etag": "\"98b976269550a98d7a56b686b5654a3c\"",
+    "size": 46550
   },
   "assets/shots/png-to-ico.webp": {
     "url": "https://awesomemygo.dev/shots/png-to-ico.webp",
@@ -5777,6 +6092,11 @@
     "etag": "\"3c1e40f280b6ad6410387f54046bce1f\"",
     "size": 37962
   },
+  "assets/shots/temino.webp": {
+    "url": "https://awesomemygo.dev/shots/temino.webp",
+    "etag": "\"74d0e66053ddb9da5d7c4809334604c5\"",
+    "size": 76884
+  },
   "assets/shots/tendedero-in-mygo.webp": {
     "url": "https://awesomemygo.dev/shots/tendedero-in-mygo.webp",
     "etag": "\"f6eb4ae52503358d0336127391a38a4f\"",
@@ -5856,6 +6176,11 @@
     "url": "https://awesomemygo.dev/shots/tomoru.webp",
     "etag": "\"eeba998ddaee69704d55a04ff47bc451\"",
     "size": 31498
+  },
+  "assets/shots/tossy.webp": {
+    "url": "https://awesomemygo.dev/shots/tossy.webp",
+    "etag": "\"eb24f32e5d417d20423ff6abdac686b0\"",
+    "size": 43724
   },
   "assets/shots/touko.webp": {
     "url": "https://awesomemygo.dev/shots/touko.webp",
@@ -6107,6 +6432,16 @@
     "etag": "\"6a35724c5b3201303139551b60b4c909\"",
     "size": 31950
   },
+  "assets/shots/xdl.webp": {
+    "url": "https://awesomemygo.dev/shots/xdl.webp",
+    "etag": "\"f95943585f85e5fd0d4720c8a57615e1\"",
+    "size": 7106
+  },
+  "assets/shots/xi.webp": {
+    "url": "https://awesomemygo.dev/shots/xi.webp",
+    "etag": "\"deb7b13f78e6aeaaf7cca2d7c8f34856\"",
+    "size": 38218
+  },
   "assets/shots/xiangqi-go.webp": {
     "url": "https://awesomemygo.dev/shots/xiangqi-go.webp",
     "etag": "\"70d7de763a94f3ecd3185e79997aff1a\"",
@@ -6119,8 +6454,8 @@
   },
   "assets/shots/xiaomu-desktop.webp": {
     "url": "https://awesomemygo.dev/shots/xiaomu-desktop.webp",
-    "etag": "\"4cf08618f7f3479ae5089ba361229fea\"",
-    "size": 85012
+    "etag": "\"c7a47535b86e983b6f100c4a541ae4c5\"",
+    "size": 66746
   },
   "assets/shots/yeek.webp": {
     "url": "https://awesomemygo.dev/shots/yeek.webp",
@@ -6156,6 +6491,11 @@
     "url": "https://awesomemygo.dev/shots/yt-music-player.webp",
     "etag": "\"56c2a628a40d995b19a8f84d89d04dc8\"",
     "size": 40828
+  },
+  "assets/shots/ytb-music.webp": {
+    "url": "https://awesomemygo.dev/shots/ytb-music.webp",
+    "etag": "\"d0cfb1d477ea78b713e9169d762f9318\"",
+    "size": 37102
   },
   "assets/shots/ytbplus.webp": {
     "url": "https://awesomemygo.dev/shots/ytbplus.webp",
