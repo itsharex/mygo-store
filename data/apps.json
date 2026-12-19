@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
   "asOf": "2026-12-16",
-  "syncedAt": "2026-12-16T14:26:52Z",
+  "syncedAt": "2026-12-19T09:15:53Z",
   "apps": [
     {
       "slug": "2048",
@@ -14407,6 +14407,43 @@
       "license": null,
       "icon": "assets/icons/my-vm.webp",
       "shot": "assets/shots/my-vm.webp"
+    },
+    {
+      "slug": "myaoi",
+      "name": "Myaoi",
+      "author": "Ayuilos",
+      "kind": "native",
+      "platforms": [
+        "mac",
+        "win",
+        "linux"
+      ],
+      "group": "ai",
+      "category": "UtilitiesApplication",
+      "url": "https://myaoi.ayuilos.me",
+      "repo": "ayuilos/myaoi",
+      "identifier": "me.ayuilos.myaoi",
+      "summary": {
+        "en": "A native desktop AI translation, freeze-frame OCR, speech readout and modular pipeline panel.",
+        "zh-CN": "原生桌面 AI 划词翻译、定格截图 OCR、语音朗读与模块化流水线面板（喵译）。",
+        "zh-TW": "原生桌面 AI 選字翻譯、定格截圖 OCR、語音朗讀與模組化流水線面板（喵譯）。",
+        "ja": "ネイティブデスクトップ AI 翻訳・フリーズ画面 OCR・音声読み上げ・モジュラーパイプラインパネル。",
+        "ko": "네이티브 데스크톱 AI 번역, 화면 정지 OCR, 음성 읽기(TTS) 및 모듈형 파이프라인 패널."
+      },
+      "description": {
+        "en": "Myaoi is a pure-Go, CGO-free desktop AI text panel drawn with MyGo's native UI across macOS, Windows and Linux. Summon a draggable, pinnable Spotlight Liquid Glass panel with Dynamic Island progress from any app, run serial or parallel Stage-Branch AI pipelines with pre-send reversible privacy masking, use offline or AI OCR and TTS, and connect external agents over a local Unix socket CLI and MCP server.",
+        "zh-CN": "Myaoi（喵译）是纯 Go、无 CGO 编写的原生桌面 AI 文本面板，基于 MyGo 原生 UI 支持 macOS、Windows 与 Linux。可在任意应用中一键唤起支持自由拖动、钉住置顶与灵动岛后台进度的 Spotlight 毛玻璃面板，编排串并行 Stage-Branch AI 流水线与发送前可逆隐私脱敏，支持离线/AI OCR 与语音朗读，并通过本机 Unix Socket CLI 与 MCP 服务接入外部 Agent。",
+        "zh-TW": "Myaoi（喵譯）是純 Go、無 CGO 撰寫的原生桌面 AI 文字面板，基於 MyGo 原生 UI 支援 macOS、Windows 與 Linux。可在任意應用中一鍵喚起支援自由拖曳、釘選置頂與靈動島背景進度的 Spotlight 毛玻璃面板，編排串並行 Stage-Branch AI 流水線與傳送前可逆隱私遮罩，支援離線/AI OCR 與語音朗讀，並透過本機 Unix Socket CLI 與 MCP 服務串接外部 Agent。",
+        "ja": "Myaoi は macOS・Windows・Linux 向けに MyGo のネイティブ UI で構築された純 Go・CGO 不要のデスクトップ AI テキストパネルです。ドラッグやピン留め、Dynamic Island のバックグラウンド進捗を備えた Spotlight 風のリキッドグラスパネルをどこからでも呼び出し、送信前可逆プライバシーマスキング付きの直列・並列 AI パイプライン、オフライン/AI OCR・TTS、ローカル Unix ソケット CLI および MCP サーバー連携を利用できます。",
+        "ko": "Myaoi는 macOS, Windows, Linux에서 MyGo 네이티브 UI로 그려지는 순수 Go(CGO 없음) 데스크톱 AI 텍스트 패널입니다. 드래그와 고정, Dynamic Island 백그라운드 진행 표시를 지원하는 Spotlight 스타일의 리퀴드 글래스 패널을 어디서나 호출하고, 전송 전 가역 개인정보 마스킹이 적용된 직렬·병렬 AI 파이프라인, 오프라인/AI OCR 및 TTS, 로컬 Unix 소켓 CLI와 MCP 서버 연동을 제공합니다."
+      },
+      "added": "2026-12-18T13:00:00Z",
+      "score": 33.5,
+      "likes": 0,
+      "stars": null,
+      "license": null,
+      "icon": null,
+      "shot": null
     },
     {
       "slug": "mycast",
