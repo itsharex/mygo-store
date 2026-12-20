@@ -1215,11 +1215,6 @@
     "etag": "\"3a2ab4a955eace84c0f41fc716e0100c\"",
     "size": 2080
   },
-  "assets/icons/haruhikage-app.webp": {
-    "url": "https://awesomemygo.dev/icons/haruhikage-app.webp",
-    "etag": "\"87e61dd5437dddbad3ef16c662f1a703\"",
-    "size": 3014
-  },
   "assets/icons/hd2-font-maker.webp": {
     "url": "https://awesomemygo.dev/icons/hd2-font-maker.webp",
     "etag": "\"903de5c2725ab69d7296435a9e636919\"",
@@ -1957,11 +1952,6 @@
     "etag": "\"202d521740167ac1d8a1f7e790702392\"",
     "size": 1044
   },
-  "assets/icons/mu.webp": {
-    "url": "https://awesomemygo.dev/icons/mu.webp",
-    "etag": "\"da08db44073235219b2eac32f910e4f3\"",
-    "size": 1164
-  },
   "assets/icons/mujicacut.webp": {
     "url": "https://awesomemygo.dev/icons/mujicacut.webp",
     "etag": "\"3fa555d1957d6115f00c3dddbe3eb226\"",
@@ -2116,11 +2106,6 @@
     "url": "https://awesomemygo.dev/icons/mygotion.webp",
     "etag": "\"f485d517fe41a3536ea1bb9accdd153a\"",
     "size": 502
-  },
-  "assets/icons/myguo.webp": {
-    "url": "https://awesomemygo.dev/icons/myguo.webp",
-    "etag": "\"5a5d25760846bcbce725271787502e25\"",
-    "size": 3386
   },
   "assets/icons/mylock.webp": {
     "url": "https://awesomemygo.dev/icons/mylock.webp",
@@ -2764,11 +2749,6 @@
     "url": "https://awesomemygo.dev/icons/rediscli.webp",
     "etag": "\"45f0809220fdab650700e52dee722e01\"",
     "size": 3086
-  },
-  "assets/icons/renew.webp": {
-    "url": "https://awesomemygo.dev/icons/renew.webp",
-    "etag": "\"2138a752657d24948c6f41b72b7ffdb7\"",
-    "size": 1300
   },
   "assets/icons/repo-hopper.webp": {
     "url": "https://awesomemygo.dev/icons/repo-hopper.webp",
@@ -4872,11 +4852,6 @@
     "etag": "\"03db7d58afc935a56a0ace7152cd4b95\"",
     "size": 13064
   },
-  "assets/shots/haruhikage-app.webp": {
-    "url": "https://awesomemygo.dev/shots/haruhikage-app.webp",
-    "etag": "\"b57172192921ed418452d898b5c6c863\"",
-    "size": 60596
-  },
   "assets/shots/hd2-font-maker.webp": {
     "url": "https://awesomemygo.dev/shots/hd2-font-maker.webp",
     "etag": "\"9bbe2384f718fa6da2b1a263dd2e6782\"",
@@ -5612,11 +5587,6 @@
     "etag": "\"5f74fbb7371c16cb9719d474ef5b8571\"",
     "size": 12756
   },
-  "assets/shots/mu.webp": {
-    "url": "https://awesomemygo.dev/shots/mu.webp",
-    "etag": "\"cea2555a6e5414279397226e9e0af39f\"",
-    "size": 25998
-  },
   "assets/shots/mujicacut.webp": {
     "url": "https://awesomemygo.dev/shots/mujicacut.webp",
     "etag": "\"127e192c916c8f0aa4dfe58a461b7aa4\"",
@@ -5771,11 +5741,6 @@
     "url": "https://awesomemygo.dev/shots/mygotion.webp",
     "etag": "\"0c60bc6e03d2e0203797953f9611d42a\"",
     "size": 26644
-  },
-  "assets/shots/myguo.webp": {
-    "url": "https://awesomemygo.dev/shots/myguo.webp",
-    "etag": "\"56c0ce4b303b347e833a08e8b4e4478d\"",
-    "size": 50682
   },
   "assets/shots/mylock.webp": {
     "url": "https://awesomemygo.dev/shots/mylock.webp",
@@ -6421,11 +6386,6 @@
     "url": "https://awesomemygo.dev/shots/rediscli.webp",
     "etag": "\"17d5cf3a494b245fe8bdcb59144c7fec\"",
     "size": 14796
-  },
-  "assets/shots/renew.webp": {
-    "url": "https://awesomemygo.dev/shots/renew.webp",
-    "etag": "\"0a3047de10a9d859fc599637a8e4236b\"",
-    "size": 62588
   },
   "assets/shots/repo-hopper.webp": {
     "url": "https://awesomemygo.dev/shots/repo-hopper.webp",
