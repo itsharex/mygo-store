@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
   "asOf": "2026-12-16",
-  "syncedAt": "2026-12-20T09:25:33Z",
+  "syncedAt": "2026-12-21T10:39:02Z",
   "apps": [
     {
       "slug": "2048",
@@ -12664,7 +12664,7 @@
       "category": "DeveloperApplication",
       "url": "https://github.com/kotuke/lumilo",
       "repo": "kotuke/lumilo",
-      "identifier": "ru.kotuke.lumilo",
+      "identifier": "ru.kotuke.syntha",
       "summary": {
         "en": "A macOS menu-bar panel for local LLM engines.",
         "zh-CN": "macOS 菜单栏面板，管理本地 LLM 引擎。",
@@ -19102,7 +19102,7 @@
       "category": null,
       "url": "https://github.com/v420v/pixelrow",
       "repo": "v420v/pixelrow",
-      "identifier": "com.example.pixelrow",
+      "identifier": "io.github.v420v.pixelrow",
       "summary": {
         "en": "A database client that groups connections and tabs by project and switches them together.",
         "zh-CN": "按项目归组连接与标签页、一并切换的数据库客户端。",
