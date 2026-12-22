@@ -36,13 +36,18 @@
   },
   "assets/icons/agent-discord-presence.webp": {
     "url": "https://awesomemygo.dev/icons/agent-discord-presence.webp",
-    "etag": "\"c70dc332d3217fa6e07c1407556531a8\"",
-    "size": 2982
+    "etag": "\"957d57913702ff31540c5a4666371892\"",
+    "size": 4046
   },
   "assets/icons/agent-kanban.webp": {
     "url": "https://awesomemygo.dev/icons/agent-kanban.webp",
     "etag": "\"a15657deaa75482434b72f74b601b310\"",
     "size": 2526
+  },
+  "assets/icons/agent-remote-control-arc-w2hq.webp": {
+    "url": "https://awesomemygo.dev/icons/agent-remote-control-arc-w2hq.webp",
+    "etag": "\"1176c45cc378141eb1a47457a5289355\"",
+    "size": 1870
   },
   "assets/icons/agent-remote-control-arc.webp": {
     "url": "https://awesomemygo.dev/icons/agent-remote-control-arc.webp",
@@ -91,8 +96,8 @@
   },
   "assets/icons/ai-limit.webp": {
     "url": "https://awesomemygo.dev/icons/ai-limit.webp",
-    "etag": "\"38cbbc752d8c22614b631f993a3994ec\"",
-    "size": 920
+    "etag": "\"d5b6b87dc2ccf711ed8a4ddac0de44a0\"",
+    "size": 3862
   },
   "assets/icons/ai-usage.webp": {
     "url": "https://awesomemygo.dev/icons/ai-usage.webp",
@@ -185,6 +190,11 @@
     "etag": "\"1235ad85bf5106c81dbc70bc472f67c2\"",
     "size": 1690
   },
+  "assets/icons/arca.webp": {
+    "url": "https://awesomemygo.dev/icons/arca.webp",
+    "etag": "\"c6543a08441e5c8591a867233cf90e97\"",
+    "size": 2340
+  },
   "assets/icons/arcmd.webp": {
     "url": "https://awesomemygo.dev/icons/arcmd.webp",
     "etag": "\"a44b310054749a6d6b5fd46ddfea32da\"",
@@ -199,6 +209,11 @@
     "url": "https://awesomemygo.dev/icons/arion.webp",
     "etag": "\"f72976bed39b013f3d84d2611040e104\"",
     "size": 1716
+  },
+  "assets/icons/armari.webp": {
+    "url": "https://awesomemygo.dev/icons/armari.webp",
+    "etag": "\"33525afcf5f5511c80d2a90cd46588f3\"",
+    "size": 2128
   },
   "assets/icons/aster.webp": {
     "url": "https://awesomemygo.dev/icons/aster.webp",
@@ -330,6 +345,11 @@
     "etag": "\"0de5ae665b1b475d773faba300283d6e\"",
     "size": 1792
   },
+  "assets/icons/blade-mail.webp": {
+    "url": "https://awesomemygo.dev/icons/blade-mail.webp",
+    "etag": "\"466c5cb7e88bfbe3c183d3c5986a2ad2\"",
+    "size": 2882
+  },
   "assets/icons/block.webp": {
     "url": "https://awesomemygo.dev/icons/block.webp",
     "etag": "\"0e6dca288efffb5f8efdbe2e008303d5\"",
@@ -364,6 +384,11 @@
     "url": "https://awesomemygo.dev/icons/bowerbird.webp",
     "etag": "\"106a7f6117153bd013dd35f2b6a33593\"",
     "size": 3460
+  },
+  "assets/icons/boxd.webp": {
+    "url": "https://awesomemygo.dev/icons/boxd.webp",
+    "etag": "\"0c3fd06d24098473abd46719ae404f74\"",
+    "size": 1812
   },
   "assets/icons/bucketeer.webp": {
     "url": "https://awesomemygo.dev/icons/bucketeer.webp",
@@ -505,6 +530,11 @@
     "etag": "\"eb7ffc72d5106b9c3807d5056a465dfb\"",
     "size": 1482
   },
+  "assets/icons/clashmygo.webp": {
+    "url": "https://awesomemygo.dev/icons/clashmygo.webp",
+    "etag": "\"bd0571659c5b4432ef93c2b66d10cacc\"",
+    "size": 2838
+  },
   "assets/icons/clashx-go.webp": {
     "url": "https://awesomemygo.dev/icons/clashx-go.webp",
     "etag": "\"ff009fb1e63f3ba2d8a24235c5ff791b\"",
@@ -515,6 +545,11 @@
     "etag": "\"6af31d59-38c4\"",
     "lastModified": "Tue, 10 Nov 2026 13:34:17 GMT",
     "size": 14532
+  },
+  "assets/icons/clip.webp": {
+    "url": "https://awesomemygo.dev/icons/clip.webp",
+    "etag": "\"ebc52df7f2453b3d2ec869dd4b2b0b5a\"",
+    "size": 1798
   },
   "assets/icons/clipboard-go.webp": {
     "url": "https://awesomemygo.dev/icons/clipboard-go.webp",
@@ -551,6 +586,21 @@
     "url": "https://awesomemygo.dev/icons/codei18n.webp",
     "etag": "\"69320ef35d513a76feb07654163ef140\"",
     "size": 1146
+  },
+  "assets/icons/codex-usage-dashboard.webp": {
+    "url": "https://awesomemygo.dev/icons/codex-usage-dashboard.webp",
+    "etag": "\"b39b73f2a1834c98c969bd9182ec3d6e\"",
+    "size": 1998
+  },
+  "assets/icons/cody-desktop.webp": {
+    "url": "https://awesomemygo.dev/icons/cody-desktop.webp",
+    "etag": "\"0bf2b46cf2d28de430460de89f87084a\"",
+    "size": 3782
+  },
+  "assets/icons/cofellow.webp": {
+    "url": "https://awesomemygo.dev/icons/cofellow.webp",
+    "etag": "\"6bbc5f7d858b29cbf646ddba58d0e115\"",
+    "size": 3076
   },
   "assets/icons/colab-yoga.webp": {
     "url": "https://awesomemygo.dev/icons/colab-yoga.webp",
@@ -596,6 +646,11 @@
     "url": "https://awesomemygo.dev/icons/courrier.webp",
     "etag": "\"fc832b692945d392e0b9bb7466b597f4\"",
     "size": 1734
+  },
+  "assets/icons/cove-murongg.webp": {
+    "url": "https://awesomemygo.dev/icons/cove-murongg.webp",
+    "etag": "\"b6ca7d2e58b5cc1cbce94629c436d6f0\"",
+    "size": 1920
   },
   "assets/icons/cove.webp": {
     "url": "https://awesomemygo.dev/icons/cove.webp",
@@ -777,6 +832,11 @@
     "etag": "\"3434b242f3d7d7ddc1a4dfed14d41450\"",
     "size": 1494
   },
+  "assets/icons/dsh-mygo-sakikotgw.webp": {
+    "url": "https://awesomemygo.dev/icons/dsh-mygo-sakikotgw.webp",
+    "etag": "\"93f65f4925173082268f47cf4ddef515\"",
+    "size": 3500
+  },
   "assets/icons/dsh-mygo.webp": {
     "url": "https://awesomemygo.dev/icons/dsh-mygo.webp",
     "etag": "\"9c74c426387c95c911a26daed91219c6\"",
@@ -841,6 +901,11 @@
     "url": "https://awesomemygo.dev/icons/echo.webp",
     "etag": "\"21a643559e4f43fbf442de8caeff4242\"",
     "size": 1618
+  },
+  "assets/icons/effect-tavern.webp": {
+    "url": "https://awesomemygo.dev/icons/effect-tavern.webp",
+    "etag": "\"d1210286eb04fd1833364119f9bf727e\"",
+    "size": 1108
   },
   "assets/icons/elir.webp": {
     "url": "https://awesomemygo.dev/icons/elir.webp",
@@ -1144,6 +1209,11 @@
     "url": "https://awesomemygo.dev/icons/gosthy.webp",
     "etag": "\"6d02c324f5a78c89776b47da23848100\"",
     "size": 2174
+  },
+  "assets/icons/gotero.webp": {
+    "url": "https://awesomemygo.dev/icons/gotero.webp",
+    "etag": "\"4bef1b7439ecd40426280c2ab5879a9e\"",
+    "size": 1906
   },
   "assets/icons/gotify-desktop.webp": {
     "url": "https://awesomemygo.dev/icons/gotify-desktop.webp",
@@ -1526,6 +1596,11 @@
     "etag": "\"9317a1990296fb305a7c020c71d4c637\"",
     "size": 1884
   },
+  "assets/icons/lapwing.webp": {
+    "url": "https://awesomemygo.dev/icons/lapwing.webp",
+    "etag": "\"07f078127482ef73991f11a1e25fc3f4\"",
+    "size": 1346
+  },
   "assets/icons/lark-music.webp": {
     "url": "https://awesomemygo.dev/icons/lark-music.webp",
     "etag": "\"4b4bc538795f3682460755fdb6372c2d\"",
@@ -1762,8 +1837,8 @@
   },
   "assets/icons/mcpctl.webp": {
     "url": "https://awesomemygo.dev/icons/mcpctl.webp",
-    "etag": "\"38cbbc752d8c22614b631f993a3994ec\"",
-    "size": 920
+    "etag": "\"a42756eae5b52606372e461f6567a08f\"",
+    "size": 6448
   },
   "assets/icons/md-previewer-mygo.webp": {
     "url": "https://awesomemygo.dev/icons/md-previewer-mygo.webp",
@@ -1887,6 +1962,11 @@
     "etag": "\"9902efaf1c679bb525ba362b621a55c4\"",
     "size": 3620
   },
+  "assets/icons/modspace.webp": {
+    "url": "https://awesomemygo.dev/icons/modspace.webp",
+    "etag": "\"97f980c77527fae81f711c038573fcde\"",
+    "size": 2230
+  },
   "assets/icons/mojian.webp": {
     "url": "https://awesomemygo.dev/icons/mojian.webp",
     "etag": "\"8834a75749287f9cc06f3fc05c6028bc\"",
@@ -1977,6 +2057,11 @@
     "etag": "\"2a79d953f48c8161b1b2447e6570d26e\"",
     "size": 2570
   },
+  "assets/icons/musicforev.webp": {
+    "url": "https://awesomemygo.dev/icons/musicforev.webp",
+    "etag": "\"d361b449e200b057dcde79d552fd52dc\"",
+    "size": 1574
+  },
   "assets/icons/mux.webp": {
     "url": "https://awesomemygo.dev/icons/mux.webp",
     "etag": "\"a7ee0c67c508b34233564660e90fdc28\"",
@@ -1991,6 +2076,11 @@
     "url": "https://awesomemygo.dev/icons/my-vm.webp",
     "etag": "\"19d3de663d351aeb8de2a861dc854bdf\"",
     "size": 1642
+  },
+  "assets/icons/myaoi.webp": {
+    "url": "https://awesomemygo.dev/icons/myaoi.webp",
+    "etag": "\"d740a5cb3e046a766f9b286d39761fc7\"",
+    "size": 2646
   },
   "assets/icons/mycast.webp": {
     "url": "https://awesomemygo.dev/icons/mycast.webp",
@@ -2049,8 +2139,8 @@
   },
   "assets/icons/mygo-jsonfmt.webp": {
     "url": "https://awesomemygo.dev/icons/mygo-jsonfmt.webp",
-    "etag": "\"888d41f704db7572be1decb1077d961b\"",
-    "size": 5906
+    "etag": "\"3895fabfc90cac3ed609f0a14a87ff50\"",
+    "size": 2040
   },
   "assets/icons/mygo-kgou.webp": {
     "url": "https://awesomemygo.dev/icons/mygo-kgou.webp",
@@ -2288,6 +2378,11 @@
     "etag": "\"46861cccbe6db6bf712956ca45912ee0\"",
     "size": 1546
   },
+  "assets/icons/nte-optimizer.webp": {
+    "url": "https://awesomemygo.dev/icons/nte-optimizer.webp",
+    "etag": "\"6c768d8464c01ffbbe2f59d4c15300ad\"",
+    "size": 4426
+  },
   "assets/icons/numbo.webp": {
     "url": "https://awesomemygo.dev/icons/numbo.webp",
     "etag": "\"dc2c5f86afc78c640a21cbca243e339e\"",
@@ -2373,10 +2468,25 @@
     "etag": "\"5d68b176cbe224d6ed9f355ac4bd39bf\"",
     "size": 3972
   },
+  "assets/icons/openkara.webp": {
+    "url": "https://awesomemygo.dev/icons/openkara.webp",
+    "etag": "\"3b83e9fdcb5f0eefc2c4a08190b14948\"",
+    "size": 2182
+  },
+  "assets/icons/openlapwing.webp": {
+    "url": "https://awesomemygo.dev/icons/openlapwing.webp",
+    "etag": "\"a2afaa98d77fed03f71f9cdae0b9b24a\"",
+    "size": 2308
+  },
   "assets/icons/openprintcast.webp": {
     "url": "https://awesomemygo.dev/icons/openprintcast.webp",
     "etag": "\"f4b0aac46b9b3860873d2fa6a03c7863\"",
     "size": 2260
+  },
+  "assets/icons/opensolid.webp": {
+    "url": "https://awesomemygo.dev/icons/opensolid.webp",
+    "etag": "\"2f8ea15e376b2a5301de8c38afc54440\"",
+    "size": 4466
   },
   "assets/icons/opensynapse.webp": {
     "url": "https://awesomemygo.dev/icons/opensynapse.webp",
@@ -2568,6 +2678,11 @@
     "etag": "\"278fe309ea29c9cafa0a84f90fa013f2\"",
     "size": 5614
   },
+  "assets/icons/pohon-keluarga.webp": {
+    "url": "https://awesomemygo.dev/icons/pohon-keluarga.webp",
+    "etag": "\"5be4d42f682927c98438521a2c46bb3c\"",
+    "size": 2120
+  },
   "assets/icons/polish.webp": {
     "url": "https://awesomemygo.dev/icons/polish.webp",
     "etag": "\"4fb482f6d8c605d76ce9f4745eada360\"",
@@ -2648,6 +2763,16 @@
     "etag": "\"6af31d59-6454\"",
     "lastModified": "Tue, 10 Nov 2026 13:34:17 GMT",
     "size": 25684
+  },
+  "assets/icons/pureutils.webp": {
+    "url": "https://awesomemygo.dev/icons/pureutils.webp",
+    "etag": "\"f026713209f08ab61adea4ce0129e957\"",
+    "size": 2230
+  },
+  "assets/icons/pyxidanthera.webp": {
+    "url": "https://awesomemygo.dev/icons/pyxidanthera.webp",
+    "etag": "\"8aea220169f22cde6fe22c1eed95c3b2\"",
+    "size": 5186
   },
   "assets/icons/qmdr.webp": {
     "url": "https://awesomemygo.dev/icons/qmdr.webp",
@@ -2824,6 +2949,11 @@
     "url": "https://awesomemygo.dev/icons/rubick.webp",
     "etag": "\"890dda6a00b01a575eb874f6a3f06b8c\"",
     "size": 2322
+  },
+  "assets/icons/sailry-code.webp": {
+    "url": "https://awesomemygo.dev/icons/sailry-code.webp",
+    "etag": "\"a0af4c9545ec3df90e90ee0c6f2386a7\"",
+    "size": 2178
   },
   "assets/icons/sailry.webp": {
     "url": "https://awesomemygo.dev/icons/sailry.webp",
@@ -3085,6 +3215,11 @@
     "etag": "\"fc3db880ef20a4a2d0bcfcf7de5de1bf\"",
     "size": 2098
   },
+  "assets/icons/tangbao.webp": {
+    "url": "https://awesomemygo.dev/icons/tangbao.webp",
+    "etag": "\"ee4063369189d12568da67c9f385150e\"",
+    "size": 4682
+  },
   "assets/icons/tangentry.webp": {
     "url": "https://awesomemygo.dev/icons/tangentry.webp",
     "etag": "\"9e8ec06dfd5d3bf39f395133650fd03a\"",
@@ -3137,8 +3272,8 @@
   },
   "assets/icons/thesourcebox.webp": {
     "url": "https://awesomemygo.dev/icons/thesourcebox.webp",
-    "etag": "\"186aa0f56748f64832d4b30835fed424\"",
-    "size": 1112
+    "etag": "\"7a8933f0356dd36ba1d5a92e9b0c8a17\"",
+    "size": 1248
   },
   "assets/icons/thunderstrike-controller-tool.webp": {
     "url": "https://awesomemygo.dev/icons/thunderstrike-controller-tool.webp",
@@ -3482,6 +3617,11 @@
     "etag": "\"9aed42200ad9644d4053e2fe03fc2e42\"",
     "size": 2376
   },
+  "assets/icons/wirereq.webp": {
+    "url": "https://awesomemygo.dev/icons/wirereq.webp",
+    "etag": "\"31baf5e0395a8a6d956aafaa50ee26b2\"",
+    "size": 1192
+  },
   "assets/icons/withdo.webp": {
     "url": "https://awesomemygo.dev/icons/withdo.webp",
     "etag": "\"33018b2e6ece4b194306c8c08980e708\"",
@@ -3524,6 +3664,11 @@
   },
   "assets/icons/xiaomu-desktop.webp": {
     "url": "https://awesomemygo.dev/icons/xiaomu-desktop.webp",
+    "etag": "\"52156b22fa7e88fca9f0f9925e7c6b9c\"",
+    "size": 1498
+  },
+  "assets/icons/xiaomu-mobile.webp": {
+    "url": "https://awesomemygo.dev/icons/xiaomu-mobile.webp",
     "etag": "\"52156b22fa7e88fca9f0f9925e7c6b9c\"",
     "size": 1498
   },
@@ -3672,6 +3817,11 @@
     "etag": "\"e1a9d0a0b58408b286118ddb05df32d5\"",
     "size": 20598
   },
+  "assets/shots/agent-remote-control-arc-w2hq.webp": {
+    "url": "https://awesomemygo.dev/shots/agent-remote-control-arc-w2hq.webp",
+    "etag": "\"b0d17293cc8a9d522a6a0da2a3d1ec42\"",
+    "size": 22292
+  },
   "assets/shots/agent-remote-control-arc.webp": {
     "url": "https://awesomemygo.dev/shots/agent-remote-control-arc.webp",
     "etag": "\"2c4dd5c8ad902537c601ca4ba6ea728f\"",
@@ -3719,8 +3869,8 @@
   },
   "assets/shots/ai-limit.webp": {
     "url": "https://awesomemygo.dev/shots/ai-limit.webp",
-    "etag": "\"dac60d21d6e28263a86e20b0fc321488\"",
-    "size": 10882
+    "etag": "\"42d92ccb581dbeb79eb422b3a227838a\"",
+    "size": 43320
   },
   "assets/shots/ai-usage.webp": {
     "url": "https://awesomemygo.dev/shots/ai-usage.webp",
@@ -3812,10 +3962,20 @@
     "etag": "\"9f7527c87705cfdff7415dab568f58e7\"",
     "size": 12232
   },
+  "assets/shots/arca.webp": {
+    "url": "https://awesomemygo.dev/shots/arca.webp",
+    "etag": "\"d74296a87c8775db800814ba69ee2e61\"",
+    "size": 27696
+  },
   "assets/shots/arcmd.webp": {
     "url": "https://awesomemygo.dev/shots/arcmd.webp",
     "etag": "\"cdcf87f5a7087b97a1eca374fc4b0a6e\"",
     "size": 84434
+  },
+  "assets/shots/aria-fm.webp": {
+    "url": "https://awesomemygo.dev/shots/aria-fm.webp",
+    "etag": "\"af45811f1d0e6e6aae7d4a19fcb3fc33\"",
+    "size": 67080
   },
   "assets/shots/ariago.webp": {
     "url": "https://awesomemygo.dev/shots/ariago.webp",
@@ -3826,6 +3986,11 @@
     "url": "https://awesomemygo.dev/shots/arion.webp",
     "etag": "\"7d01d711321f5c3cd0d95a233b966f52\"",
     "size": 30610
+  },
+  "assets/shots/armari.webp": {
+    "url": "https://awesomemygo.dev/shots/armari.svg",
+    "etag": "\"95bdbf9b7b1f7accfc09f48a0316e807\"",
+    "size": 278779
   },
   "assets/shots/aster.webp": {
     "url": "https://awesomemygo.dev/shots/aster.webp",
@@ -3957,6 +4122,11 @@
     "etag": "\"3ac93500d1a24b250a6cad2d460de970\"",
     "size": 13080
   },
+  "assets/shots/blade-mail.webp": {
+    "url": "https://awesomemygo.dev/shots/blade-mail.webp",
+    "etag": "\"8798fa13708e65aa2676b3971934e9ba\"",
+    "size": 47388
+  },
   "assets/shots/block.webp": {
     "url": "https://awesomemygo.dev/shots/block.webp",
     "etag": "\"628602d8254a867bec7a3a20254d2d55\"",
@@ -3991,6 +4161,11 @@
     "url": "https://awesomemygo.dev/shots/bowerbird.webp",
     "etag": "\"b603486ce46039ee53d99a3f50c72670\"",
     "size": 23484
+  },
+  "assets/shots/boxd.webp": {
+    "url": "https://awesomemygo.dev/shots/boxd.webp",
+    "etag": "\"080f094ef2f11afc3c482eae83298c85\"",
+    "size": 34350
   },
   "assets/shots/bucketeer.webp": {
     "url": "https://awesomemygo.dev/shots/bucketeer.webp",
@@ -4137,6 +4312,11 @@
     "etag": "\"ceb3a821890ec818ce74c9cf32e1a0af\"",
     "size": 36216
   },
+  "assets/shots/clashmygo.webp": {
+    "url": "https://awesomemygo.dev/shots/clashmygo.webp",
+    "etag": "\"4c2f389e694d89bce0bd2ef7ce58f960\"",
+    "size": 30620
+  },
   "assets/shots/clashx-go.webp": {
     "url": "https://awesomemygo.dev/shots/clashx-go.webp",
     "etag": "\"3b94590703f03363350ecaea3e59294d\"",
@@ -4146,6 +4326,11 @@
     "url": "https://awesomemygo.dev/shots/cleanzo.webp",
     "etag": "\"29e821c203333c0fee5bdd03c063c81d\"",
     "size": 29162
+  },
+  "assets/shots/clip.webp": {
+    "url": "https://awesomemygo.dev/shots/clip.webp",
+    "etag": "\"1db76197c3544de65e4b40089811473d\"",
+    "size": 63948
   },
   "assets/shots/clipboard-go.webp": {
     "url": "https://awesomemygo.dev/shots/clipboard-go.webp",
@@ -4181,6 +4366,21 @@
     "url": "https://awesomemygo.dev/shots/codei18n.webp",
     "etag": "\"779e657a13275742d39be2a925f3853b\"",
     "size": 25622
+  },
+  "assets/shots/codex-usage-dashboard.webp": {
+    "url": "https://awesomemygo.dev/shots/codex-usage-dashboard.webp",
+    "etag": "\"71dc2427dd4089d634aceca838503b23\"",
+    "size": 50570
+  },
+  "assets/shots/cody-desktop.webp": {
+    "url": "https://awesomemygo.dev/shots/cody-desktop.webp",
+    "etag": "\"67cf86847f842d48c89ec4d93205afff\"",
+    "size": 39392
+  },
+  "assets/shots/cofellow.webp": {
+    "url": "https://awesomemygo.dev/shots/cofellow.webp",
+    "etag": "\"497cfb68150ec7c4e45062cf0db827db\"",
+    "size": 54420
   },
   "assets/shots/colab-yoga.webp": {
     "url": "https://awesomemygo.dev/shots/colab-yoga.webp",
@@ -4226,6 +4426,11 @@
     "url": "https://awesomemygo.dev/shots/courrier.webp",
     "etag": "\"e6d106e2d60b01f5b8d41c2b4c7d5496\"",
     "size": 26390
+  },
+  "assets/shots/cove-murongg.webp": {
+    "url": "https://awesomemygo.dev/shots/cove-murongg.webp",
+    "etag": "\"c0148c8fc50a242dafcc8d9e3a65735b\"",
+    "size": 43236
   },
   "assets/shots/cove.webp": {
     "url": "https://awesomemygo.dev/shots/cove.webp",
@@ -4417,6 +4622,11 @@
     "etag": "\"5257a76a0e65ae8610654561535bfa89\"",
     "size": 13960
   },
+  "assets/shots/dsh-mygo-sakikotgw.webp": {
+    "url": "https://awesomemygo.dev/shots/dsh-mygo-sakikotgw.webp",
+    "etag": "\"217f27c3f37baecd4dda0baf6f55b5a7\"",
+    "size": 27580
+  },
   "assets/shots/dsh-mygo.webp": {
     "url": "https://awesomemygo.dev/shots/dsh-mygo.webp",
     "etag": "\"5cf7920a36891f292e5973231619e139\"",
@@ -4481,6 +4691,11 @@
     "url": "https://awesomemygo.dev/shots/echo.webp",
     "etag": "\"cda87cc7ee6cae22751aacda69c5b575\"",
     "size": 47844
+  },
+  "assets/shots/effect-tavern.webp": {
+    "url": "https://awesomemygo.dev/shots/effect-tavern.webp",
+    "etag": "\"62c3d1abd13f319f3895afd577d1fbab\"",
+    "size": 15872
   },
   "assets/shots/elir.webp": {
     "url": "https://awesomemygo.dev/shots/elir.webp",
@@ -4782,6 +4997,11 @@
     "etag": "\"517e48c1b1cb4208b569c593a93838c8\"",
     "size": 14776
   },
+  "assets/shots/gotero.webp": {
+    "url": "https://awesomemygo.dev/shots/gotero.webp",
+    "etag": "\"fcc69effed11e81106afbce8c9f68125\"",
+    "size": 36806
+  },
   "assets/shots/gotify-desktop.webp": {
     "url": "https://awesomemygo.dev/shots/gotify-desktop.webp",
     "etag": "\"9466ac3495d1f9b7cd5e4bd99a919447\"",
@@ -4804,8 +5024,8 @@
   },
   "assets/shots/grabvault.webp": {
     "url": "https://awesomemygo.dev/shots/grabvault.webp",
-    "etag": "\"0d146a4045fef3ea6365f6ef690ea6ee\"",
-    "size": 20910
+    "etag": "\"e360fe0b452586cabc8fe3f4ea76a2d1\"",
+    "size": 20752
   },
   "assets/shots/grove.webp": {
     "url": "https://awesomemygo.dev/shots/grove.webp",
@@ -5162,6 +5382,11 @@
     "etag": "\"cf422ec7a1b3429d27d716bea1dd556a\"",
     "size": 43820
   },
+  "assets/shots/lapwing.webp": {
+    "url": "https://awesomemygo.dev/shots/lapwing.webp",
+    "etag": "\"712434a36a02c51172a252264cc73db0\"",
+    "size": 47858
+  },
   "assets/shots/lark-music.webp": {
     "url": "https://awesomemygo.dev/shots/lark-music.webp",
     "etag": "\"f5c34fdaeedb7f2748f4a464cacfac7c\"",
@@ -5399,8 +5624,8 @@
   },
   "assets/shots/mcpctl.webp": {
     "url": "https://awesomemygo.dev/shots/mcpctl.webp",
-    "etag": "\"debb3a817e27c086eae1690ead353c8c\"",
-    "size": 3540
+    "etag": "\"6591ef0aa2fe47e8db48058d02268896\"",
+    "size": 36790
   },
   "assets/shots/md-previewer-mygo.webp": {
     "url": "https://awesomemygo.dev/shots/md-previewer-mygo.webp",
@@ -5522,6 +5747,11 @@
     "etag": "\"6065e65c707c53182d6137b6247457ed\"",
     "size": 14362
   },
+  "assets/shots/modspace.webp": {
+    "url": "https://awesomemygo.dev/shots/modspace.webp",
+    "etag": "\"1b40a9a7e3b2c3f4a7bb6aba6079b637\"",
+    "size": 21056
+  },
   "assets/shots/mojian.webp": {
     "url": "https://awesomemygo.dev/shots/mojian.webp",
     "etag": "\"a9fd3f6b64dc426be6b1d9fadb720202\"",
@@ -5612,6 +5842,11 @@
     "etag": "\"b1198c3545df3ac59777e4179a9ba683\"",
     "size": 25526
   },
+  "assets/shots/musicforev.webp": {
+    "url": "https://awesomemygo.dev/shots/musicforev.webp",
+    "etag": "\"654116acb613c1fd1b6f222b525bf84e\"",
+    "size": 104652
+  },
   "assets/shots/mux.webp": {
     "url": "https://awesomemygo.dev/shots/mux.webp",
     "etag": "\"04107011b5ba381d9bbda45af94f8294\"",
@@ -5626,6 +5861,11 @@
     "url": "https://awesomemygo.dev/shots/my-vm.webp",
     "etag": "\"712ccb31d46f34cea013107a242f7bb9\"",
     "size": 48682
+  },
+  "assets/shots/myaoi.webp": {
+    "url": "https://awesomemygo.dev/shots/myaoi.webp",
+    "etag": "\"2a5e11408ae9e8fb9fd8596a4709110d\"",
+    "size": 61214
   },
   "assets/shots/mycast.webp": {
     "url": "https://awesomemygo.dev/shots/mycast.webp",
@@ -5927,6 +6167,11 @@
     "etag": "\"fc5c81b3e7461dd2bfe147115fdcbfc1\"",
     "size": 47044
   },
+  "assets/shots/nte-optimizer.webp": {
+    "url": "https://awesomemygo.dev/shots/nte-optimizer.webp",
+    "etag": "\"c6e7acd1b436c31e0d7189453f650ad7\"",
+    "size": 81088
+  },
   "assets/shots/numbo.webp": {
     "url": "https://awesomemygo.dev/shots/numbo.webp",
     "etag": "\"9a0de12cd59c7a3eb13f686635b7776b\"",
@@ -6012,10 +6257,25 @@
     "etag": "\"fa33f36bc1a4ff06ffec59e1de01dfdd\"",
     "size": 19060
   },
+  "assets/shots/openkara.webp": {
+    "url": "https://awesomemygo.dev/shots/openkara.webp",
+    "etag": "\"2e0327b9821beef04e2ea4fb5b7550b0\"",
+    "size": 36310
+  },
+  "assets/shots/openlapwing.webp": {
+    "url": "https://awesomemygo.dev/shots/openlapwing.webp",
+    "etag": "\"0f941dbceb8e26a8ce1707b3dab91ab7\"",
+    "size": 50592
+  },
   "assets/shots/openprintcast.webp": {
     "url": "https://awesomemygo.dev/shots/openprintcast.webp",
     "etag": "\"1252cf49a8b466accf6b26465792ec34\"",
     "size": 21082
+  },
+  "assets/shots/opensolid.webp": {
+    "url": "https://awesomemygo.dev/shots/opensolid.webp",
+    "etag": "\"06f8818f86daa4fe316885e2894ff90e\"",
+    "size": 30744
   },
   "assets/shots/opensynapse.webp": {
     "url": "https://awesomemygo.dev/shots/opensynapse.webp",
@@ -6207,6 +6467,11 @@
     "etag": "\"21f92379e1fec52c63d969f79d864da6\"",
     "size": 8730
   },
+  "assets/shots/pohon-keluarga.webp": {
+    "url": "https://awesomemygo.dev/shots/pohon-keluarga.webp",
+    "etag": "\"de93366932895b06d66a79f4f857ae6f\"",
+    "size": 74996
+  },
   "assets/shots/polish.webp": {
     "url": "https://awesomemygo.dev/shots/polish.webp",
     "etag": "\"ccd8e90828ab6c79c46e02a5642fd47b\"",
@@ -6286,6 +6551,16 @@
     "url": "https://awesomemygo.dev/shots/pulse.webp",
     "etag": "\"e20b3346a694e46f5e67efde0f43d504\"",
     "size": 57782
+  },
+  "assets/shots/pureutils.webp": {
+    "url": "https://awesomemygo.dev/shots/pureutils.webp",
+    "etag": "\"842c2fbb812516c769e97aee15f4746e\"",
+    "size": 24812
+  },
+  "assets/shots/pyxidanthera.webp": {
+    "url": "https://awesomemygo.dev/shots/pyxidanthera.webp",
+    "etag": "\"b94631ab42608016f622ac299364dcc5\"",
+    "size": 107646
   },
   "assets/shots/qmdr.webp": {
     "url": "https://awesomemygo.dev/shots/qmdr.webp",
@@ -6461,6 +6736,11 @@
     "url": "https://awesomemygo.dev/shots/rubick.webp",
     "etag": "\"0ec3572c6b50b1c4f57772ac21c6d459\"",
     "size": 20994
+  },
+  "assets/shots/sailry-code.webp": {
+    "url": "https://awesomemygo.dev/shots/sailry-code.webp",
+    "etag": "\"8965605d058bd741602e0a6b4576388e\"",
+    "size": 26900
   },
   "assets/shots/sailry.webp": {
     "url": "https://awesomemygo.dev/shots/sailry.webp",
@@ -6722,6 +7002,11 @@
     "etag": "\"3aa39fb5ea4cc5c220cd161742a1a112\"",
     "size": 18032
   },
+  "assets/shots/tangbao.webp": {
+    "url": "https://awesomemygo.dev/shots/tangbao.webp",
+    "etag": "\"c1c4a8e05005a0812c9b9085a23da728\"",
+    "size": 12156
+  },
   "assets/shots/tangentry.webp": {
     "url": "https://awesomemygo.dev/shots/tangentry.webp",
     "etag": "\"0838aefc37d4601b9568c77c5351257b\"",
@@ -6929,8 +7214,8 @@
   },
   "assets/shots/unipac.webp": {
     "url": "https://awesomemygo.dev/shots/unipac.webp",
-    "etag": "\"a4011c6538fda4fe316d0e88210f5f8d\"",
-    "size": 40692
+    "etag": "\"b364471e3b1ccd73a0bad27e20eaeab2\"",
+    "size": 52234
   },
   "assets/shots/universal-s3-ui.webp": {
     "url": "https://awesomemygo.dev/shots/universal-s3-ui.webp",
@@ -7127,6 +7412,11 @@
     "etag": "\"cdf079c202c63b3cf00cc5a6ebb942a4\"",
     "size": 41400
   },
+  "assets/shots/wirereq.webp": {
+    "url": "https://awesomemygo.dev/shots/wirereq.webp",
+    "etag": "\"e58c32673b106bcb1bcbaaaf3cf56686\"",
+    "size": 29320
+  },
   "assets/shots/withdo.webp": {
     "url": "https://awesomemygo.dev/shots/withdo.webp",
     "etag": "\"7ff23ef805fe4c38d78cb4c0434cf4b3\"",
@@ -7171,6 +7461,11 @@
     "url": "https://awesomemygo.dev/shots/xiaomu-desktop.webp",
     "etag": "\"c7a47535b86e983b6f100c4a541ae4c5\"",
     "size": 66746
+  },
+  "assets/shots/xiaomu-mobile.webp": {
+    "url": "https://awesomemygo.dev/shots/xiaomu-mobile.webp",
+    "etag": "\"9ef697ae3fb27123b2d59d0650f546a9\"",
+    "size": 48064
   },
   "assets/shots/xiaoyuzhou-player.webp": {
     "url": "https://awesomemygo.dev/shots/xiaoyuzhou-player.webp",
