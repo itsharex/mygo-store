@@ -1,7 +1,7 @@
 {
   "source": "https://awesomemygo.dev/showcase",
   "asOf": "2026-12-22",
-  "syncedAt": "2026-12-22T10:17:34Z",
+  "syncedAt": "2026-12-23T10:05:33Z",
   "apps": [
     {
       "slug": "2048",
@@ -1416,7 +1416,7 @@
       "added": "2026-11-09T10:04:43Z",
       "score": 98.7,
       "likes": 35,
-      "stars": 2085,
+      "stars": 2086,
       "license": "MIT",
       "icon": "assets/icons/arcmd.webp",
       "shot": "assets/shots/arcmd.webp"
@@ -3138,7 +3138,7 @@
       "added": "2026-11-05T05:57:31Z",
       "score": 84.0,
       "likes": 2,
-      "stars": 610,
+      "stars": 611,
       "license": "MIT",
       "icon": "assets/icons/candle.webp",
       "shot": "assets/shots/candle.webp"
@@ -4975,9 +4975,9 @@
         "ko": "MyGo의 네이티브 UI로 그린 Windows·Linux용 비디오 월 플레이어로, 웹 뷰가 없습니다. 한 창에 최대 64개 화면을 두고, 화면마다 HTTP(S)-FLV, WS(S)-FLV, HLS, RTMP(S), RTSP(S) 라이브 스트림이나 로컬 파일을 따로 받아 FFmpeg로 로컬에서 디코딩하며 끊기면 다시 연결합니다. 그룹, 레이아웃, 스냅숏은 로컬에 저장되어 계정도 서버도 필요 없습니다."
       },
       "added": "2026-11-27T13:50:42Z",
-      "score": 67.3,
+      "score": 67.5,
       "likes": 1,
-      "stars": 26,
+      "stars": 27,
       "license": "MIT",
       "icon": "assets/icons/cundi.webp",
       "shot": "assets/shots/cundi.webp"
@@ -10890,7 +10890,7 @@
       "added": "2026-11-10T14:19:48Z",
       "score": 88.4,
       "likes": 3,
-      "stars": 3274,
+      "stars": 3275,
       "license": "Apache-2.0",
       "icon": "assets/icons/kite.webp",
       "shot": "assets/shots/kite.webp"
@@ -11536,9 +11536,9 @@
         "ko": "Claude Code, Codex, OpenCode 같은 코딩 에이전트와 모델 제공자 사이에 놓이는 로컬 게이트웨이입니다. OpenAI, Anthropic, Gemini 프로토콜을 변환해 Claude Code에서도 Gemini나 DeepSeek를 쓸 수 있고, 429 오류가 나면 다른 업스트림으로 넘어가며, 종료할 때 각 에이전트의 설정을 되돌립니다. 데스크톱 창과 트레이는 MyGo가 React 대시보드를 담아 만들고, 헤드리스 CLI 서버는 따로 빌드됩니다."
       },
       "added": "2026-12-12T02:34:50Z",
-      "score": 69.6,
+      "score": 69.7,
       "likes": 0,
-      "stars": 58,
+      "stars": 59,
       "license": "MIT",
       "icon": "assets/icons/lapwing.webp",
       "shot": "assets/shots/lapwing.webp"
@@ -15181,7 +15181,7 @@
       "added": "2026-11-26T02:31:39Z",
       "score": 96.4,
       "likes": 19,
-      "stars": 5910,
+      "stars": 5916,
       "license": "Apache-2.0",
       "icon": "assets/icons/mydouyin.webp",
       "shot": "assets/shots/mydouyin.webp"
@@ -15538,7 +15538,7 @@
       "added": "2026-11-08T23:53:54Z",
       "score": 86.7,
       "likes": 41,
-      "stars": 1774,
+      "stars": 1776,
       "license": "AGPL-3.0",
       "icon": "assets/icons/mygo-music.webp",
       "shot": "assets/shots/mygo-music.webp"
@@ -17861,9 +17861,9 @@
         "ko": "Claude Code, Codex, OpenCode 등 7가지 코딩 에이전트가 OpenAI, Anthropic, Google, DeepSeek 등의 모델을 쓸 수 있게 해 주는 로컬 AI 게이트웨이로, 프로토콜 간 변환을 맡습니다. 각 에이전트 설정에서 연결 항목만 고치고 종료할 때 원래대로 되돌립니다. MyGo로 빌드하는 것은 트레이 아이콘이 있는 데스크톱 앱이며 화면은 React 대시보드입니다. 헤드리스 CLI 서버는 따로 빌드합니다."
       },
       "added": "2026-12-13T02:36:31Z",
-      "score": 69.6,
+      "score": 69.7,
       "likes": 0,
-      "stars": 58,
+      "stars": 59,
       "license": "MIT",
       "icon": "assets/icons/openlapwing.webp",
       "shot": "assets/shots/openlapwing.webp"
@@ -17931,7 +17931,7 @@
         "ko": "SolidWorks의 스케치, 피처 트리, 뷰포트 조작 방식을 따르는 파라메트릭 CAD 프로토타입으로, MyGo와 TypeScript·Three.js 웹 프런트엔드로 만들었습니다. 내장 MCP 서버 덕분에 AI 어시스턴트가 지금 열려 있는 문서에서 바로 모델링하고, 이후 피처를 더블클릭해 치수를 직접 고칠 수 있습니다. 파트, 어셈블리, 도면을 다루며 STEP과 IGES를 주고받을 수 있습니다."
       },
       "added": "2026-12-15T12:22:48Z",
-      "score": 51.5,
+      "score": 51.8,
       "likes": 0,
       "stars": 9,
       "license": "MIT",
@@ -18904,7 +18904,7 @@
       "added": "2026-11-26T02:31:39Z",
       "score": 87.6,
       "likes": 1,
-      "stars": 3583,
+      "stars": 3584,
       "license": "Apache-2.0",
       "icon": "assets/icons/pinky.webp",
       "shot": "assets/shots/pinky.webp"
@@ -19925,9 +19925,9 @@
         "ko": "Windows 10·11용 데스크톱 도구를 실행 파일 하나에 담고 MyGo의 네이티브 GPU UI로 그린 앱으로, WebView도 JavaScript도 cgo도 쓰지 않습니다. 여덟 개의 플러그인이 주석과 고정이 되는 스크린샷, 화면 녹화, 검색 가능한 클립보드 기록, 40가지 이상 형식을 여는 이미지 뷰어, libmpv 기반 동영상 재생, 압축 파일 관리, 하드웨어 모니터링, NTFS 파일 검색을 맡으며, 설치할 때 필요한 것만 고를 수 있습니다."
       },
       "added": "2026-12-13T02:36:31Z",
-      "score": 67.3,
+      "score": 67.6,
       "likes": 0,
-      "stars": 16,
+      "stars": 17,
       "license": "AGPL-3.0",
       "icon": "assets/icons/pureutils.webp",
       "shot": "assets/shots/pureutils.webp"
@@ -20285,9 +20285,9 @@
         "ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS, Windows, Linux용 메뉴 막대·시스템 트레이 앱입니다. Codex, Claude Code, Grok의 구독 한도, reset credits, 로컬 세션 로그로 계산한 API 환산 비용을 보여 주고, 공급자마다 계정을 따로 관리하고 전환할 수 있습니다. 세 공급자의 전역 스킬, MCP 서버, 로컬 세션도 한곳에서 관리합니다."
       },
       "added": "2026-11-04T14:36:05Z",
-      "score": 84.6,
+      "score": 84.7,
       "likes": 2,
-      "stars": 350,
+      "stars": 351,
       "license": "AGPL-3.0",
       "icon": "assets/icons/quosparr.webp",
       "shot": "assets/shots/quosparr.webp"
@@ -24356,7 +24356,7 @@
       "added": "2026-12-07T02:32:13Z",
       "score": 87.6,
       "likes": 1,
-      "stars": 7026,
+      "stars": 7027,
       "license": "MIT",
       "icon": "assets/icons/tuios.webp",
       "shot": "assets/shots/tuios.webp"
@@ -24606,7 +24606,7 @@
       "added": "2026-11-26T02:31:39Z",
       "score": 91.1,
       "likes": 4,
-      "stars": 2260,
+      "stars": 2261,
       "license": "AGPL-3.0",
       "icon": "assets/icons/uniclipboard.webp",
       "shot": "assets/shots/uniclipboard.webp"
@@ -26563,6 +26563,42 @@
       "license": "MIT",
       "icon": "assets/icons/yesman.webp",
       "shot": "assets/shots/yesman.webp"
+    },
+    {
+      "slug": "yesplaymusic",
+      "name": "YesPlayMusic",
+      "author": "qier222",
+      "kind": "native",
+      "platforms": [
+        "win",
+        "linux",
+        "mac"
+      ],
+      "group": "media",
+      "category": null,
+      "url": "https://yesplaymusic.0xtangerine.com",
+      "repo": "qier222/YesPlayMusic",
+      "summary": {
+        "en": "A desktop music player for local music, with plugins for media servers such as Jellyfin and Plex.",
+        "zh-CN": "播放本地音乐的桌面播放器，可用插件接入 Jellyfin、Plex 等媒体服务器。",
+        "zh-TW": "播放本機音樂的桌面播放器，可用外掛連接 Jellyfin、Plex 等媒體伺服器。",
+        "ja": "ローカル音楽のデスクトッププレーヤー。Jellyfin や Plex などのサーバーにもプラグインで対応。",
+        "ko": "로컬 음악용 데스크톱 플레이어. 플러그인으로 Jellyfin, Plex 등 미디어 서버도 지원."
+      },
+      "description": {
+        "en": "A desktop music player for macOS, Windows and Linux, rewritten in Go with MyGo's native UI. It plays local music with gapless playback, ReplayGain and a 10-band equalizer, and has no online service of its own: sandboxed plugins add Emby, Jellyfin, Plex, Subsonic and WebDAV servers. A built-in MCP server lets AI agents play music for you.",
+        "zh-CN": "用 Go 重写、由 MyGo 原生 UI 绘制的桌面音乐播放器，支持 macOS、Windows 与 Linux。它播放本地音乐，支持无缝播放、ReplayGain 和 10 段均衡器；本身不带在线音乐服务，Emby、Jellyfin、Plex、Subsonic 与 WebDAV 服务器都通过沙盒中的插件接入。内置的 MCP 服务器可让 AI 智能体代为播放音乐。",
+        "zh-TW": "用 Go 重寫、由 MyGo 原生 UI 繪製的桌面音樂播放器，支援 macOS、Windows 與 Linux。它播放本機音樂，支援無縫播放、ReplayGain 和 10 段等化器；本身不帶線上音樂服務，Emby、Jellyfin、Plex、Subsonic 與 WebDAV 伺服器都透過沙盒中的外掛連接。內建的 MCP 伺服器可讓 AI 代理代為播放音樂。",
+        "ja": "Go で書き直され、MyGo のネイティブ UI で描かれた macOS・Windows・Linux 向けのデスクトップ音楽プレーヤー。ローカルの音楽をギャップレス再生、ReplayGain、10 バンドイコライザーで再生します。オンライン音楽サービスは内蔵せず、Emby・Jellyfin・Plex・Subsonic・WebDAV のサーバーにはサンドボックスで動くプラグインで接続します。内蔵の MCP サーバーを使えば、AI エージェントに再生を任せられます。",
+        "ko": "Go로 새로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 데스크톱 음악 플레이어입니다. 로컬 음악을 갭리스 재생, ReplayGain, 10밴드 이퀄라이저로 재생하며, 자체 온라인 음악 서비스는 없고 Emby, Jellyfin, Plex, Subsonic, WebDAV 서버는 샌드박스에서 실행되는 플러그인으로 연결합니다. 내장 MCP 서버로 AI 에이전트가 대신 음악을 틀 수 있습니다."
+      },
+      "added": "2026-12-22T10:08:03Z",
+      "score": 75.1,
+      "likes": 0,
+      "stars": 34147,
+      "license": "GPL-3.0",
+      "icon": "assets/icons/yesplaymusic.webp",
+      "shot": "assets/shots/yesplaymusic.webp"
     },
     {
       "slug": "yoho-music",

@@ -3692,6 +3692,11 @@
     "etag": "\"1630b92111143afc3831185934f45012\"",
     "size": 1830
   },
+  "assets/icons/yesplaymusic.webp": {
+    "url": "https://awesomemygo.dev/icons/yesplaymusic.webp",
+    "etag": "\"50a1bd4d9342eecfbceb9025e9482eb7\"",
+    "size": 3258
+  },
   "assets/icons/yoho-music.webp": {
     "url": "https://awesomemygo.dev/icons/yoho-music.webp",
     "etag": "\"87e61dd5437dddbad3ef16c662f1a703\"",
@@ -7486,6 +7491,11 @@
     "url": "https://awesomemygo.dev/shots/yesman.webp",
     "etag": "\"030f9f13ccbab2ec663ca0da03c1dc69\"",
     "size": 26910
+  },
+  "assets/shots/yesplaymusic.webp": {
+    "url": "https://awesomemygo.dev/shots/yesplaymusic.webp",
+    "etag": "\"c68670f53bc41a1d13b3cdb883ef61ae\"",
+    "size": 47118
   },
   "assets/shots/yoho-music.webp": {
     "url": "https://awesomemygo.dev/shots/yoho-music.webp",
