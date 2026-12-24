@@ -240,6 +240,11 @@
     "etag": "\"cd6e9b56ae6717e8b2b85262e8cd5ecf\"",
     "size": 2384
   },
+  "assets/icons/attacca.webp": {
+    "url": "https://awesomemygo.dev/icons/attacca.webp",
+    "etag": "\"2bf5669d56e0c1af7125ed9b17aea180\"",
+    "size": 2258
+  },
   "assets/icons/atvloadly.webp": {
     "url": "https://awesomemygo.dev/icons/atvloadly.webp",
     "etag": "\"51d49923b15558da3be0ff710a4ef219\"",
@@ -4021,6 +4026,11 @@
     "url": "https://awesomemygo.dev/shots/atrust-hub.webp",
     "etag": "\"93439b3db69ee5384df58cedf0ad29a7\"",
     "size": 37228
+  },
+  "assets/shots/attacca.webp": {
+    "url": "https://awesomemygo.dev/shots/attacca.webp",
+    "etag": "\"8a4dd926a3be1a63e1a105a26c6dfba7\"",
+    "size": 41940
   },
   "assets/shots/atvloadly.webp": {
     "url": "https://awesomemygo.dev/shots/atvloadly.webp",
